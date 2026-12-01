@@ -184,6 +184,10 @@ textarea{min-height:84px;resize:vertical}
 .risk{background:var(--paper);border-radius:var(--r-md);padding:16px 18px;border-inline-start:6px solid var(--mag)}
 .risk b{color:var(--plum);font-size:18px}
 .risk p{color:var(--muted);margin-top:4px}
+.ex{margin-top:10px;display:grid;gap:6px}
+.ex div{background:var(--mag-soft);color:var(--ink);border-radius:10px;padding:8px 12px;font-size:16px;line-height:1.5}
+.ex div b{color:var(--mag);font-size:inherit}
+.ex .cost{display:block;color:var(--muted);font-size:13px;font-weight:700;margin-top:2px}
 
 .weeks{display:grid;gap:12px;margin-top:16px}
 .week{background:var(--paper);border-radius:var(--r-md);padding:16px 18px;border:1.5px solid var(--line)}
@@ -315,7 +319,7 @@ const SAMPLE = { field:"ייעוץ ושירותים מקצועיים", offer:"ל
   sources:["המלצות מפה לאוזן","אינסטגרם"], ideal:"בעלות עסקים שרוצות לצמוח בלי להישחק", win:"סדרת רילסים שהביאה פניות", pains:["אין לי זמן לתוכן","תלות במפה לאוזן"],
   goal:"להגדיל הכנסות", income:"20 עד 35 אלף ₪", why:"לעבוד 4 ימים בשבוע", hours:"3 עד 5 שעות", team:"לבד לגמרי",
   repeatTasks:["תיאום פגישות והודעות ללקוחות","מענה לשאלות שחוזרות בוואטסאפ","הצעות מחיר וחשבוניות"], timeHog:["אדמיניסטרציה וניירת","תוכן ושיווק"], hoursFree:"3 עד 5 שעות",
-  initiatives:["קורס דיגיטלי","כלי או אוטומציה לעסק","ניוזלטר ורשימת תפוצה"], trainings:["AI ואוטומציות","מכירות ושיחות סגירה"],
+  initiatives:["קורס דיגיטלי","שיתופי פעולה","כלי או אוטומציה לעסק"], trainings:["AI ואוטומציות","כנס מקצועי בתחום","מכירות ושיחות סגירה"],
   bMarketing:"3,000 עד 10,000 ₪", bTraining:"1,000 עד 3,000 ₪", bTools:"1,000 עד 3,000 ₪",
   platforms:["אינסטגרם","פייסבוק","ווטסאפ עסקי"], freq:"פעם בשבוע", site:"לא", ads:"ניסיתי בלי הצלחה", weekType:"רוב הזמן בעבודה עם לקוחות", name:"דוגמה" };
 
@@ -597,16 +601,22 @@ function localPlan(a){
   ];
   const weekly = parts.map(([t,p,n])=>({task:t,minutes:Math.max(15,Math.round(total*p/15)*15),note:n}));
 
+  /* דוגמה מעשית לכל מוקש: [טקסט, הערת עלות אופציונלית] */
+  const COLLAB=["שיתופי פעולה: יש קבוצות של יוצרות ויוצרי תוכן שמחכים להצעה בתחום שלך. העלי פוסט עם הצעה שווה, וכתבי מה את מציעה ומעניקה בתמורה ליצירת תוכן לעסק שלך."];
+  const PEER=["צרי קשר עם קולגה בתחום משלים (לא מתחרה) והציעו יחד חבילה, לייב או הגרלה משותפת ללקוחות של שתיכן."];
+  const WEEKLY=["תזמון משימה קבועה בכל שבוע לניהול ויצירת התוכן: תזכורת עם רשימת הצילומים, הפוסטים והתגובות של השבוע."];
   const riskPool=[];
-  if(pains.includes("אין לי זמן לתוכן")||H<=2) riskPool.push(["אין זמן לתוכן","לצלם פעם בחודש ביום אחד את כל התוכן, ולתזמן מראש."]);
-  if(pains.includes("תלות במפה לאוזן")||(src.length<=2&&src.includes("המלצות מפה לאוזן"))) riskPool.push(["תלות בהמלצות","להוסיף ערוץ פניות שני שאת שולטת בו, ולמדוד אותו כל חודש."]);
-  if(pains.includes("שחיקה ועומס")) riskPool.push(["שחיקה","לקבוע בלוק זמן קבוע לשיווק ולא יותר. עדיף קצב קטן ועקבי."]);
-  if(pains.includes("לא ברור לי מה לפרסם")) riskPool.push(["תקיעות בתוכן","3 נושאים קבועים ורשימה של 30 רעיונות מראש מהשאלות של הלקוחות."]);
-  if(pains.includes("המחירים שלי נמוכים מדי")) riskPool.push(["מחיר נמוך","לעדכן מחיר ללקוחות חדשות בלבד ולבנות חבילה עם ערך מוסף."]);
-  if(a.ads==="ניסיתי בלי הצלחה" && !noBudget) riskPool.push(["קמפיינים שלא מחזירים","להתחיל מתוכן שכבר הצליח אורגנית, ולבדוק בתקציב קטן לפני הגדלה."]);
-  riskPool.push(["לאבד פוקוס באמצע השנה","בתחילת כל רבעון לחזור לתוכנית הזו ולבחור רק 3 פעולות."]);
-  riskPool.push(["לנסות הכל בבת אחת","פלטפורמה מרכזית אחת. רק כשהיא עובדת מוסיפים עוד."]);
-  const risks = riskPool.slice(0,3).map(([risk,fix])=>({risk,fix}));
+  if(pains.includes("אין לי זמן לתוכן")||H<=2) riskPool.push(["אין זמן לתוכן","לצלם פעם בחודש ביום אחד את כל התוכן, ולתזמן מראש.",[["בואי נלמד ליצור דמות אווטאר משלך, שמתלבשת ומתאפרת ומצלמת את התוכן במקומך.","נדרש לכך מנוי בתשלום בשתי מערכות שונות"],WEEKLY]]);
+  if(pains.includes("אין מספיק פניות")) riskPool.push(["מעט פניות","ערוץ פניות קבוע אחד, עם קריאה לפעולה ברורה בכל תוכן.",[COLLAB,["מגנט לידים: כלי או מדריך חינמי שאוסף שמות וטלפונים, כמו הכלי שמילאת עכשיו."]]]);
+  if(pains.includes("תלות במפה לאוזן")||(src.length<=2&&src.includes("המלצות מפה לאוזן"))) riskPool.push(["תלות בהמלצות","להוסיף ערוץ פניות שני שאת שולטת בו, ולמדוד אותו כל חודש.",[COLLAB,PEER]]);
+  if(pains.includes("שחיקה ועומס")) riskPool.push(["שחיקה","לקבוע בלוק זמן קבוע לשיווק ולא יותר. עדיף קצב קטן ועקבי.",[WEEKLY,["תשובות מוכנות ומענה אוטומטי בוואטסאפ עסקי לשאלות שחוזרות, כדי שלא תהיי זמינה כל היום."]]]);
+  if(pains.includes("לא ברור לי מה לפרסם")) riskPool.push(["תקיעות בתוכן","3 נושאים קבועים ורשימה של 30 רעיונות מראש מהשאלות של הלקוחות.",[["הדביקי ל־Claude את השאלות שלקוחות שואלות אותך, ובקשי ממנו 30 רעיונות לרילסים, כל אחד עם משפט פתיחה."],WEEKLY]]);
+  if(pains.includes("המחירים שלי נמוכים מדי")) riskPool.push(["מחיר נמוך","לעדכן מחיר ללקוחות חדשות בלבד ולבנות חבילה עם ערך מוסף.",[["בני חבילת פרימיום: השירות הרגיל ועוד בונוס, כמו שיחת מעקב או מדריך אישי, במחיר גבוה יותר."]]]);
+  if(pains.includes("פניות לא רלוונטיות")) riskPool.push(["פניות לא מתאימות","לסנן לפני השיחה, לא בזמן השיחה.",[["טופס קצר של 3 שאלות לפני קביעת שיחה: מה התקציב, מה הצורך ומתי רוצים להתחיל."]]]);
+  if(a.ads==="ניסיתי בלי הצלחה" && !noBudget) riskPool.push(["קמפיינים שלא מחזירים","להתחיל מתוכן שכבר הצליח אורגנית, ולבדוק בתקציב קטן לפני הגדלה.",[["קחי את הרילס שהכי הצליח לך השנה והריצי אותו כמודעה בתקציב יומי קטן לשבוע אחד, לפני שמגדילים."]]]);
+  riskPool.push(["לאבד פוקוס באמצע השנה","בתחילת כל רבעון לחזור לתוכנית הזו ולבחור רק 3 פעולות.",[["תזמון משימה בתחילת כל רבעון: תזכורת לפתוח את התוכנית ולבחור 3 פעולות לרבעון הקרוב."]]]);
+  riskPool.push(["לנסות הכל בבת אחת","פלטפורמה מרכזית אחת. רק כשהיא עובדת מוסיפים עוד.",[["בחרי פלטפורמה אחת ל־90 יום, ורשמי בכל שבוע כמה פניות הגיעו ממנה."]]]);
+  const risks = riskPool.slice(0,3).map(([risk,fix,ex])=>({risk,fix,ex:ex||[]}));
 
   const first30=[
     {week:"שבוע 1", tasks:["לבחור מטרה אחת לרבעון ולכתוב אותה במקום שרואים", "לחסום ביומן את שעות השיווק הקבועות", offer?"לנסח מחדש את ההצעה במשפט אחד":"לנסח את ההצעה המרכזית במשפט אחד"]},
@@ -639,7 +649,13 @@ function localPlan(a){
   };
   const rt=(a.repeatTasks||[]).filter(t=>TASKS[t]);
   const improvements=rt.slice(0,5).map(t=>({area:t,how:TASKS[t][0],first:TASKS[t][1]}));
-  const hogs=(a.timeHog||[]).filter(x=>HOG[x]).map(x=>({area:x,insight:HOG[x]}));
+  const HOG_EX={
+    "תוכן ושיווק":[["דמות אווטאר משלך, שמתלבשת ומתאפרת ומצלמת את התוכן במקומך.","נדרש לכך מנוי בתשלום בשתי מערכות שונות"]],
+    "מענה להודעות ופניות":[["תשובות מוכנות בוואטסאפ עסקי ל־10 השאלות שהכי חוזרות, והודעת פתיחה אוטומטית עם שעות המענה."]],
+    "אדמיניסטרציה וניירת":[["תזמון משימה שבועית שמסכמת לך את הפניות, החשבוניות והתשלומים שעוד פתוחים."]],
+    "ללמוד כלים חדשים":[["רדאר מתוזמן שבודק לך כנסים וסדנאות בתחומים שמעניינים אותך ונותן סקירה קצרה על כל אחד מהם."]]
+  };
+  const hogs=(a.timeHog||[]).filter(x=>HOG[x]).map(x=>({area:x,insight:HOG[x],ex:HOG_EX[x]||[]}));
   const efficiency={
     goal: a.hoursFree?`לפנות ${a.hoursFree} בשבוע עד סוף Q2`:"לפנות זמן קבוע בכל שבוע",
     hogs, improvements,
@@ -659,7 +675,19 @@ function localPlan(a){
     "שיתופי פעולה":["חשיפה לקהל חדש בלי תקציב פרסום","רשימה של 5 עסקים משלימים ופנייה לראשון","כל רבעון"],
     "שימוש ב־AI בעבודה":["חיסכון בזמן על כתיבה, רעיונות, סיכומים ומענה","לבחור 2 תהליכים קבועים ולהכניס להם AI","Q1"]
   };
-  let moves=(a.initiatives||[]).filter(m=>MOVES[m]).map(m=>({name:m,why:MOVES[m][0],first:MOVES[m][1],when:MOVES[m][2]}));
+  const MOVE_EX={
+    "קורס דיגיטלי":[["בניית כלי אינטראקטיבי למכירה באמצעות Claude: למשל שאלון שבונה ללקוחה תוכנית אישית, ממש כמו הכלי הזה.","נדרש מנוי של 20$ בחודש"]],
+    "כלי או אוטומציה לעסק":[["תזמון משימה קבועה בכל שבוע לניהול ויצירת התוכן, שמכינה לך רשימה של מה לצלם ולפרסם."]],
+    "סדנאות והרצאות":[["סדנת זום של שעה וחצי לקבוצה קטנה. את ההקלטה אפשר למכור אחר כך כמוצר."]],
+    "ליווי קבוצתי":[["6 מפגשי זום שבועיים וקבוצת וואטסאפ סגורה לשאלות בין המפגשים."]],
+    "מנוי או קהילה בתשלום":[["קהילה עם מפגש חודשי קבוע, תבנית או כלי חדש בכל חודש וקבוצה לשאלות."]],
+    "מוצר דיגיטלי (מדריך, תבניות)":[["ערכת תבניות (הודעות ללקוחות, הצעות מחיר, פוסטים) שנמכרת דרך דף נחיתה וקישור תשלום."]],
+    "אתר או דף נחיתה חדש":[["דף נחיתה אחד עם טופס שנשמר ישר לגיליון לידים, ושולחים אותו בכל תשובה לפנייה."]],
+    "ניוזלטר ורשימת תפוצה":[["מדריך חינמי בתמורה לאימייל, וניוזלטר קצר פעם בשבועיים."]],
+    "שיתופי פעולה":[COLLAB,PEER],
+    "שימוש ב־AI בעבודה":[["הקליטי הודעה קולית על נושא, ובקשי מ־Claude להפוך אותה לפוסט ולתסריט לרילס בסגנון שלך."]]
+  };
+  let moves=(a.initiatives||[]).filter(m=>MOVES[m]).map(m=>({name:m,why:MOVES[m][0],first:MOVES[m][1],when:MOVES[m][2],ex:MOVE_EX[m]||[]}));
   if(!moves.length){
     const h0=(a.timeHog||[])[0];
     moves=[{name:"מהלך אחד לבחירה",why:h0?`הכי הרבה שעות הולכות היום על "${h0}", שם השיפור ירגיש הכי מהר`:"עדיף מהלך אחד שמבוצע עד הסוף",first:"לבחור עד סוף Q1 מהלך אחד ולבדוק ביקוש",when:"החלטה ב־Q1"}];
@@ -679,7 +707,20 @@ function localPlan(a){
     "כנס מקצועי בתחום":"להתעדכן, להכיר אנשים ולבנות שיתופי פעולה"
   };
   const noTrainBudget=(a.bTraining||"")==="אין תקציב כרגע";
-  const training=(a.trainings||[]).filter(t=>TRAIN[t]).map((t,i)=>({topic:t,why:TRAIN[t],when:"Q"+Math.min(4,1+i)}));
+  const RADAR=["כנסים והעשרה: צרי רדאר מתוזמן שבודק לך כנסים וסדנאות בתחומים שמעניינים אותך ונותן סקירה על כל אחד מהם."];
+  const TRAIN_EX={
+    "שיווק ותוכן":[["סדרת תוכן קבועה אחת, למשל \"שאלה של לקוחה\", במשך חודש, ולספור כמה פניות הגיעו ממנה."]],
+    "מכירות ושיחות סגירה":[["תסריט שיחה של 5 שאלות, ותרגול עם Claude כשהוא משחק לקוחה מתלבטת."]],
+    "פרסום ממומן":[["קמפיין בדיקה על רילס שכבר הצליח, וקריאת התוצאות אחרי שבוע."]],
+    "AI ואוטומציות":[["דמות אווטאר משלך שמצלמת תוכן במקומך.","נדרש לכך מנוי בתשלום בשתי מערכות שונות"],["תזמון משימה קבועה בכל שבוע לניהול ויצירת התוכן."]],
+    "תמחור וניהול כספים":[["גיליון שמחשב כמה את מרוויחה לשעה בכל שירות."]],
+    "ניהול זמן וארגון":[["תזמון משימה שבועית שמזכירה לך לתכנן את השבוע לפני שהוא מתחיל."]],
+    "מיתוג ואימג'":[["ערכת מותג אחת: לוגו, 3 צבעים, פונט ותבניות קבועות לרשתות."]],
+    "צילום ועריכת וידאו":[["יום צילום חודשי מהנייד עם חצובה ואור טבעי, ועריכה באפליקציה."]],
+    "ניהול צוות":[["מסמך נהלים קצר לכל משימה שמעבירים, עם דוגמה לתוצאה טובה."]],
+    "כנס מקצועי בתחום":[RADAR]
+  };
+  const training=(a.trainings||[]).filter(t=>TRAIN[t]).map((t,i)=>({topic:t,why:TRAIN[t],when:"Q"+Math.min(4,1+i),ex:TRAIN_EX[t]||[]}));
   const trainingNote=noTrainBudget?"בלי תקציב הדרכות: וובינרים חינמיים, קהילות מקצועיות ותוכן מקצועי ביוטיוב. נושא אחד לרבעון.":"נושא אחד לרבעון, ומיישמים לפני שעוברים לבא.";
 
   /* ---- תקציב 2027 ---- */
@@ -723,6 +764,7 @@ function localPlan(a){
 }
 
 /* ================= PLAN RENDER ================= */
+function exHtml(ex){ if(!ex||!ex.length) return ""; return `<div class="ex">${ex.map(e=>{const [t,c]=Array.isArray(e)?e:[e]; return `<div><b>💡 לדוגמה:</b> ${esc(t)}${c?`<span class="cost">💳 ${esc(c)}</span>`:""}</div>`}).join("")}</div>`; }
 function renderPlan(p, demo){
   const name=esc((state.a.name||"").trim());
   const maxMin=Math.max(...p.weekly.map(w=>w.minutes));
@@ -733,17 +775,17 @@ function renderPlan(p, demo){
   h += `<div class="qcards">${p.quarters.map(q=>`<article class="qcard"><header><h3>${esc(q.q)} · ${esc(q.theme)}</h3><span class="tag">${esc(q.focus)}</span></header><ul>${q.actions.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><div class="ms">🏁 אבן דרך: ${esc(q.milestone)}</div></article>`).join("")}</div></div>`;
   if(p.efficiency){ const e=p.efficiency;
     h += `<div class="sec"><div class="k">שיפור וייעול</div><h2>איפה העסק יכול לעבוד חכם יותר</h2><div class="goal">⏱️ ${esc(e.goal)}</div>`;
-    if(e.hogs&&e.hogs.length) h += `<div class="risks">${e.hogs.map(x=>`<div class="risk"><b>${esc(x.area)}</b><p>${esc(x.insight)}</p></div>`).join("")}</div>`;
+    if(e.hogs&&e.hogs.length) h += `<div class="risks">${e.hogs.map(x=>`<div class="risk"><b>${esc(x.area)}</b><p>${esc(x.insight)}</p>${exHtml(x.ex)}</div>`).join("")}</div>`;
     if(e.improvements&&e.improvements.length) h += `<div class="qcards">${e.improvements.map(x=>`<article class="qcard"><header><h3>${esc(x.area)}</h3><span class="tag">לייעול</span></header><p class="mv">${esc(x.how)}</p><div class="ms">👣 צעד ראשון: ${esc(x.first)}</div></article>`).join("")}</div>`;
     h += `<p class="intro">${esc(e.note||"")}</p></div>`; }
   if(p.moves&&p.moves.length){
-    h += `<div class="sec"><div class="k">מהלכים חדשים</div><h2>מה בונים ב־2027</h2><div class="qcards">${p.moves.map(m=>`<article class="qcard"><header><h3>${esc(m.name)}</h3><span class="tag">${esc(m.when)}</span></header><p class="mv">${esc(m.why)}</p><div class="ms">👣 צעד ראשון: ${esc(m.first)}</div></article>`).join("")}</div></div>`; }
+    h += `<div class="sec"><div class="k">מהלכים חדשים</div><h2>מה בונים ב־2027</h2><div class="qcards">${p.moves.map(m=>`<article class="qcard"><header><h3>${esc(m.name)}</h3><span class="tag">${esc(m.when)}</span></header><p class="mv">${esc(m.why)}</p><div class="ms">👣 צעד ראשון: ${esc(m.first)}</div>${exHtml(m.ex)}</article>`).join("")}</div></div>`; }
   if((p.training&&p.training.length)||p.trainingNote){
-    h += `<div class="sec"><div class="k">הדרכות והתפתחות</div><h2>מה כדאי ללמוד השנה</h2>${(p.training||[]).length?`<div class="risks">${p.training.map(t=>`<div class="risk"><b>📚 ${esc(t.topic)} <span class="tag">${esc(t.when||"")}</span></b><p>${esc(t.why)}</p></div>`).join("")}</div>`:""}<p class="intro">${esc(p.trainingNote||"")}</p></div>`; }
+    h += `<div class="sec"><div class="k">הדרכות והתפתחות</div><h2>מה כדאי ללמוד השנה</h2>${(p.training||[]).length?`<div class="risks">${p.training.map(t=>`<div class="risk"><b>📚 ${esc(t.topic)} <span class="tag">${esc(t.when||"")}</span></b><p>${esc(t.why)}</p>${exHtml(t.ex)}</div>`).join("")}</div>`:""}<p class="intro">${esc(p.trainingNote||"")}</p></div>`; }
   if(p.budget){ const b=p.budget;
     h += `<div class="sec"><div class="k">תקציב 2027</div><h2>נכנסים לשנה עם תקציב ידוע</h2><div class="goal">💰 תקציב שנתי כולל: ${esc(b.total)}</div><div class="qcards">${(b.lines||[]).map(l=>`<article class="qcard"><header><h3>${esc(l.cat)}</h3><span class="tag">${esc(l.range)}</span></header><ul>${(l.items||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></article>`).join("")}</div><p class="intro">${esc(b.rule||"")}</p></div>`; }
   h += `<div class="sec"><div class="k">קצב שבועי</div><h2>איך נראה שבוע שיווק</h2><p class="intro">${esc(p.weeklyNote||"")}</p><div class="weekly anim">${p.weekly.map((w,i)=>`<div><div class="wrow"><span class="n">${esc(w.task)}</span><span class="b"><i style="width:${Math.round(w.minutes/maxMin*100)}%;animation-delay:${i*0.12}s"></i></span><span class="m">${fmt(w.minutes)}</span></div>${w.note?`<div class="wnote">${esc(w.note)}</div>`:""}</div>`).join("")}</div></div>`;
-  h += `<div class="sec"><div class="k">מה עלול לעצור אותך</div><h2>3 סיכונים ואיך עוקפים</h2><div class="risks">${p.risks.map(r=>`<div class="risk"><b>⚠️ ${esc(r.risk)}</b><p>${esc(r.fix)}</p></div>`).join("")}</div></div>`;
+  h += `<div class="sec"><div class="k">מה עלול לעצור אותך</div><h2>3 סיכונים ואיך עוקפים</h2><div class="risks">${p.risks.map(r=>`<div class="risk"><b>⚠️ ${esc(r.risk)}</b><p>${esc(r.fix)}</p>${exHtml(r.ex)}</div>`).join("")}</div></div>`;
   h += `<div class="sec"><div class="k">מתחילות עכשיו</div><h2>30 הימים הראשונים</h2><p class="intro">סמני כל משימה שסיימת. זה נשמר אצלך בדפדפן.</p><div class="weeks">${p.first30.map((w,wi)=>`<div class="week"><h3>${esc(w.week)}</h3>${w.tasks.map((t,ti)=>{const id=`t${wi}_${ti}`, on=state.done&&state.done[id];return `<label class="${on?"done":""}"><input type="checkbox" data-t="${id}" ${on?"checked":""}><span>${esc(t)}</span></label>`}).join("")}</div>`).join("")}</div></div>`;
   h += `<div class="tools"><button class="btn2" id="pdfBtn" type="button">⬇️ שמירה כ־PDF</button><button class="btn2" id="shareBtn" type="button">💌 שלחי לחברה שצריכה את זה</button><button class="btn2" id="restartBtn" type="button">↻ למלא מחדש</button></div><p class="note" id="pdfNote" hidden></p>`;
   const waText = encodeURIComponent(`היי מלי, מילאתי את מפת הדרכים ל־2027 ואשמח שנבנה את זה יחד 💜`);
