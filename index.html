@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>מפת הדרכים שלי ל־2027</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="כלי חינמי של מלי אביטבול: ראיון קצר על העסק, ותוכנית פעולה אישית ל־2027.">
+<meta property="og:title" content="מפת הדרכים שלי ל־2027 | MALI Media & Digital">
+<meta property="og:description" content="7 דקות של ראיון, ותוכנית פעולה אישית לעסק שלך לשנה הבאה.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&display=swap">
+<style>
+/* Layout concept: an editorial "launch roadmap" — magazine-style hero, one-question-per-screen interview, plan rendered as a quarterly launch sheet. */
+:root{
+  --plum:#49144F; --plum-deep:#2E0A33; --plum-soft:#F4ECF5; --mag:#D82878; --mag-soft:#FCE6F0;
+  --silver:#C8C9C9; --ink:#1B0F1D; --muted:#6B5A6E; --line:#E7DCE9; --paper:#FFFFFF; --bg:#FBF8FB;
+  --font:'Assistant', 'Segoe UI', Arial, sans-serif;
+  --r-lg:28px; --r-md:18px; --r-sm:12px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+.wrap{max-width:760px;margin:0 auto;padding-block:28px 60px}
+h1,h2,h3{font-weight:800;line-height:1.08;text-wrap:balance;margin:0;color:var(--plum)}
+p{margin:0}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--mag);outline-offset:3px;border-radius:8px}
+[hidden]{display:none!important}
+
+/* brand bar */
+.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;direction:ltr;text-decoration:none}
+.logo img{height:42px;width:auto}
+.logo .wm{line-height:1}
+.logo .wm b{display:block;font-weight:800;font-size:22px;letter-spacing:2px;color:var(--plum)}
+.logo .wm span{display:block;font-weight:700;font-size:11px;letter-spacing:2.6px;color:var(--mag)}
+.pill{font-size:13px;font-weight:700;letter-spacing:.5px;color:var(--plum);background:var(--plum-soft);padding:6px 12px;border-radius:30px;white-space:nowrap}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;margin-top:28px}
+.eyebrow{font-weight:800;color:var(--mag);font-size:15px;letter-spacing:1.5px}
+.hero h1{font-size:clamp(40px,7.4vw,66px);margin-top:10px}
+.hero h1 .w{display:inline-block;opacity:1}
+.hero h1 em{font-style:normal;color:var(--mag)}
+.hero .lead{font-size:20px;color:var(--muted);margin-top:16px;max-width:34ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.meta span{font-size:14px;font-weight:700;color:var(--plum);background:var(--paper);border:1.5px solid var(--line);padding:6px 12px;border-radius:30px}
+.cta{appearance:none;border:0;cursor:pointer;background:var(--mag);color:#fff;font-weight:800;font-size:20px;padding:16px 28px;border-radius:16px;box-shadow:0 12px 28px rgba(216,40,120,.32);display:inline-flex;align-items:center;gap:10px;margin-top:26px;transition:transform .15s}
+.cta:hover{transform:translateY(-2px)}
+.cta:disabled{opacity:.45;box-shadow:none;cursor:not-allowed;transform:none}
+.cta svg{width:22px;height:22px}
+
+/* hero stage with photo */
+.stage{position:relative;aspect-ratio:4/5;max-width:100%}
+.arch{position:absolute;inset:8% 10% 0 10%;border-radius:200px 200px 26px 26px;background:linear-gradient(170deg,var(--plum) 0%,#6D2276 60%,var(--mag) 140%);overflow:hidden;box-shadow:0 30px 60px rgba(73,20,79,.28)}
+.arch::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 2px,transparent 2px 38px)}
+.photo{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:96%;width:auto;max-width:none;z-index:3;filter:drop-shadow(0 18px 30px rgba(46,10,51,.35))}
+.ph{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:62%;height:78%;z-index:2}
+.tri{position:absolute;z-index:4}
+.chip{position:absolute;z-index:5;background:var(--paper);border-radius:14px;padding:10px 14px;font-weight:800;font-size:15px;color:var(--plum);box-shadow:0 14px 30px rgba(46,10,51,.18);white-space:nowrap}
+.chip small{display:block;font-weight:600;color:var(--muted);font-size:12px}
+.chip.c1{top:14%;right:-2%}
+.chip.c2{bottom:12%;left:-4%}
+.bar-chip{display:flex;gap:4px;margin-top:6px}
+.bar-chip i{display:block;height:6px;border-radius:4px;background:var(--mag)}
+
+@media (prefers-reduced-motion:no-preference){
+  .hero h1 .w{animation:wordIn .7s cubic-bezier(.2,.8,.2,1) both}
+  .arch{animation:archIn 1s cubic-bezier(.2,.8,.2,1) both}
+  .photo,.ph{animation:rise 1.1s .25s cubic-bezier(.2,.8,.2,1) both}
+  .tri.t1{animation:triIn1 1.2s .5s cubic-bezier(.2,.8,.2,1) both, floaty 6s 1.8s ease-in-out infinite}
+  .tri.t2{animation:triIn2 1.2s .65s cubic-bezier(.2,.8,.2,1) both, floaty 7s 2s ease-in-out infinite reverse}
+  .tri.t3{animation:triIn3 1.2s .8s cubic-bezier(.2,.8,.2,1) both}
+  .chip.c1{animation:pop .6s 1.2s cubic-bezier(.2,1.4,.4,1) both, floaty 5s 2s ease-in-out infinite}
+  .chip.c2{animation:pop .6s 1.45s cubic-bezier(.2,1.4,.4,1) both}
+  .bar-chip i{animation:grow 1s 1.7s ease-out both;transform-origin:right}
+}
+@keyframes wordIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes archIn{from{clip-path:inset(100% 0 0 0 round 200px 200px 26px 26px)}to{clip-path:inset(0 0 0 0 round 200px 200px 26px 26px)}}
+@keyframes rise{from{opacity:0;transform:translate(-50%,40px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes triIn1{from{opacity:0;transform:translate(-120px,-60px) rotate(-60deg) scale(.4)}to{opacity:1;transform:none}}
+@keyframes triIn2{from{opacity:0;transform:translate(120px,80px) rotate(80deg) scale(.4)}to{opacity:1;transform:none}}
+@keyframes triIn3{from{opacity:0;transform:translateY(80px) scale(.3)}to{opacity:1;transform:none}}
+@keyframes floaty{50%{transform:translateY(-10px)}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+.how div{background:var(--paper);border:1.5px solid var(--line);border-radius:var(--r-md);padding:16px}
+.how b{display:block;color:var(--mag);font-size:14px;letter-spacing:1px}
+.how strong{display:block;color:var(--plum);font-size:19px;margin-top:2px}
+.how p{color:var(--muted);font-size:15px;margin-top:4px}
+
+/* INTERVIEW */
+.progress{margin-top:22px}
+.progress .lbl{display:flex;justify-content:space-between;font-size:14px;font-weight:700;color:var(--muted)}
+.track{height:10px;background:var(--plum-soft);border-radius:10px;margin-top:8px;overflow:hidden}
+.track i{display:block;height:100%;width:0;background:linear-gradient(270deg,var(--mag),var(--plum));border-radius:10px;transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.card{background:var(--paper);border-radius:var(--r-lg);padding:28px 24px;margin-top:20px;box-shadow:0 18px 50px rgba(73,20,79,.08)}
+.step-k{font-weight:800;color:var(--mag);font-size:14px;letter-spacing:1.5px}
+.card h2{font-size:clamp(28px,5vw,38px);margin-top:6px}
+.card .hint{color:var(--muted);margin-top:6px}
+.q{margin-top:26px}
+.q > label,.q > .ql{display:block;font-weight:800;color:var(--plum);font-size:19px}
+.q .sub{font-size:14px;color:var(--muted);font-weight:600;margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.chips button{appearance:none;cursor:pointer;border:2px solid var(--line);background:var(--paper);color:var(--ink);font-size:17px;font-weight:600;padding:11px 16px;border-radius:14px;min-height:48px;transition:all .15s}
+.chips button:hover{border-color:var(--plum)}
+.chips button[aria-pressed="true"]{border-color:var(--mag);background:var(--mag-soft);color:var(--plum);font-weight:800}
+input[type=text],input[type=tel],input[type=email],textarea{width:100%;font:inherit;font-size:18px;border:2px solid var(--line);border-radius:14px;padding:13px 16px;margin-top:10px;background:var(--paper);color:var(--ink)}
+input:focus,textarea:focus{outline:none;border-color:var(--mag)}
+textarea{min-height:84px;resize:vertical}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:28px}
+.ghost{appearance:none;background:none;border:0;cursor:pointer;font-weight:700;color:var(--muted);font-size:17px;padding:12px 6px}
+.nav .cta{margin-top:0}
+.err{color:#B4123F;font-weight:700;font-size:15px;margin-top:10px}
+.consent{display:flex;gap:12px;align-items:flex-start;margin-top:18px;font-size:16px;color:var(--muted)}
+.consent input{width:24px;height:24px;margin-top:2px;accent-color:var(--mag);flex:none}
+.consent a{color:var(--plum);font-weight:700}
+
+/* LOADING */
+.loading{text-align:center;padding:60px 0}
+.loader{display:flex;gap:8px;justify-content:center;align-items:flex-end;height:70px}
+.loader i{display:block;width:16px;border-radius:6px;background:var(--plum);animation:eq 1s ease-in-out infinite}
+.loader i:nth-child(2){animation-delay:.15s;background:var(--mag)}
+.loader i:nth-child(3){animation-delay:.3s}
+.loader i:nth-child(4){animation-delay:.45s;background:var(--mag)}
+@keyframes eq{0%,100%{height:16px}50%{height:70px}}
+.loading h2{margin-top:26px;font-size:32px}
+.loading p{color:var(--muted);margin-top:10px;min-height:1.6em;font-size:19px}
+
+/* PLAN */
+.plan-head{background:var(--plum);color:#fff;border-radius:var(--r-lg);padding:32px 26px;margin-top:22px;position:relative;overflow:hidden}
+.plan-head::after{content:"";position:absolute;left:-40px;bottom:-60px;width:220px;height:220px;background:var(--mag);opacity:.35;clip-path:polygon(0 0,100% 50%,0 100%)}
+.plan-head .eyebrow{color:#FFB3D3}
+.plan-head h1{color:#fff;font-size:clamp(34px,6vw,52px);margin-top:8px;position:relative;z-index:1}
+.plan-head .pos{margin-top:18px;font-size:21px;line-height:1.45;background:rgba(255,255,255,.1);border-radius:16px;padding:16px 18px;position:relative;z-index:1}
+.plan-head .pos b{display:block;color:#FFB3D3;font-size:13px;letter-spacing:1.5px;margin-bottom:4px}
+.sec{margin-top:34px}
+.sec > .k{font-weight:800;color:var(--mag);font-size:14px;letter-spacing:1.5px}
+.sec > h2{font-size:clamp(26px,4.6vw,34px);margin-top:4px}
+.sec > .intro{color:var(--muted);margin-top:6px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.metric{background:var(--paper);border:1.5px solid var(--line);border-radius:var(--r-md);padding:16px}
+.metric b{display:block;font-size:24px;color:var(--plum);font-weight:800;line-height:1.15}
+.metric span{display:block;color:var(--muted);font-size:15px;margin-top:6px}
+.goal{background:var(--mag-soft);border-radius:var(--r-md);padding:18px 20px;margin-top:16px;font-size:21px;font-weight:700;color:var(--plum)}
+
+/* quarterly launch timeline (horizontal stair) */
+.road{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px;align-items:end}
+.qcol{display:flex;flex-direction:column}
+.qbar{border-radius:14px 14px 4px 4px;background:linear-gradient(180deg,var(--mag),var(--plum));color:#fff;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;transform-origin:bottom}
+.qbar b{font-size:26px;line-height:1}
+.qbar span{font-size:13px;font-weight:700;opacity:.9}
+.road.anim .qbar{animation:stair .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes stair{from{transform:scaleY(.05);opacity:.3}to{transform:none;opacity:1}}
+.qcards{display:grid;gap:12px;margin-top:16px}
+.qcard{background:var(--paper);border-radius:var(--r-md);padding:18px 20px;border:1.5px solid var(--line)}
+.qcard header{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.qcard h3{font-size:22px}
+.qcard .tag{font-size:13px;font-weight:800;color:var(--mag);letter-spacing:1px}
+.qcard ul{margin:10px 0 0;padding-inline-start:20px}
+.qcard li{margin-top:4px}
+.qcard .mv{margin:10px 0 0}
+.risk .tag{font-size:12px;font-weight:800;color:var(--mag);margin-inline-start:6px}
+.sec .goal + .risks,.sec .goal + .qcards{margin-top:14px}
+.qcard .ms{margin-top:12px;font-weight:700;color:var(--plum);background:var(--plum-soft);border-radius:10px;padding:8px 12px;font-size:16px}
+
+/* weekly rhythm bars */
+.weekly{margin-top:16px;display:grid;gap:12px}
+.wrow{display:grid;grid-template-columns:150px 1fr 70px;gap:12px;align-items:center}
+.wrow .n{font-weight:700;color:var(--plum);font-size:16px}
+.wrow .b{height:16px;background:var(--plum-soft);border-radius:10px;overflow:hidden}
+.wrow .b i{display:block;height:100%;border-radius:10px;background:linear-gradient(270deg,var(--mag),var(--plum));transform-origin:right;transform:scaleX(1)}
+.weekly.anim .b i{animation:grow 1.1s cubic-bezier(.2,.8,.2,1) both}
+.wrow .m{font-weight:800;color:var(--mag);font-variant-numeric:tabular-nums;text-align:left;font-size:15px;white-space:nowrap}
+.wnote{color:var(--muted);font-size:15px;margin-top:4px}
+
+.risks{display:grid;gap:12px;margin-top:16px}
+.risk{background:var(--paper);border-radius:var(--r-md);padding:16px 18px;border-inline-start:6px solid var(--mag)}
+.risk b{color:var(--plum);font-size:18px}
+.risk p{color:var(--muted);margin-top:4px}
+
+.weeks{display:grid;gap:12px;margin-top:16px}
+.week{background:var(--paper);border-radius:var(--r-md);padding:16px 18px;border:1.5px solid var(--line)}
+.week h3{font-size:19px}
+.week label{display:flex;gap:10px;align-items:flex-start;margin-top:10px;cursor:pointer}
+.week input{width:22px;height:22px;accent-color:var(--mag);flex:none;margin-top:3px}
+.week label.done span{text-decoration:line-through;color:var(--muted)}
+
+.closing{margin-top:36px;background:linear-gradient(160deg,var(--plum),var(--plum-deep));color:#fff;border-radius:var(--r-lg);padding:30px 24px}
+.closing h2{color:#fff;font-size:clamp(28px,5vw,38px)}
+.closing p{opacity:.9;margin-top:10px;font-size:19px}
+.closing .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn2{appearance:none;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:17px;padding:14px 20px;border-radius:14px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff}
+.btn2.solid{background:var(--mag);border-color:var(--mag)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.tools .btn2{color:var(--plum);border-color:var(--line);background:var(--paper)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;z-index:50}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+footer{margin-top:40px;text-align:center;font-size:14px;color:var(--muted)}
+footer a{color:var(--plum)}
+.demo-flag{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:var(--mag);background:var(--mag-soft);padding:4px 10px;border-radius:20px}
+
+@media (max-width:640px){
+  body{font-size:17px}
+  .hero{grid-template-columns:1fr}
+  .stage{order:-1;width:min(330px,88%);margin:0 auto}
+  .how{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr}
+  .wrow{grid-template-columns:110px 1fr 58px;gap:8px}
+  .road{gap:6px}
+  .qbar b{font-size:20px}
+  .card{padding:24px 18px}
+}
+@media print{
+  body{background:#fff}
+  .brand .pill,.tools,.closing .row,footer,.nav,.toast{display:none!important}
+  .plan-head,.closing{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .qcard,.week,.risk,.metric{break-inside:avoid}
+  .weekly .b i,.road .qbar{animation:none!important}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="brand">
+    <a class="logo" href="#" aria-label="MALI Media & Digital">
+      <img id="logoImg" src="assets/logo.png" alt="MALI Media & Digital" hidden>
+      <span id="logoFallback" style="display:flex;align-items:center;gap:10px">
+        <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 8 L46 32 L10 56Z" fill="#49144F"/><path d="M26 18 L56 32 L26 46Z" fill="#D82878" opacity=".92"/></svg>
+        <span class="wm"><b>MALI</b><span>MEDIA &amp; DIGITAL</span></span>
+      </span>
+    </a>
+    <span class="pill">כלי חינמי</span>
+  </header>
+
+  <!-- ===== WELCOME ===== -->
+  <section id="v-welcome">
+    <div class="hero">
+      <div>
+        <div class="eyebrow">מפת הדרכים שלי ל־2027</div>
+        <h1 id="heroTitle"><span class="w">תבני</span> <span class="w">את</span> <span class="w">השנה</span> <span class="w">הבאה</span> <span class="w"><em>כמו</em></span> <span class="w"><em>השקת</em></span> <span class="w"><em>מוצר.</em></span></h1>
+        <p class="lead">עונים על ראיון קצר על העסק, ומקבלים תוכנית פעולה אישית: מטרה, מפת דרכים לפי רבעונים, קצב שבועי ו־30 ימים ראשונים.</p>
+        <div class="meta"><span>⏱️ כ־7 דקות</span><span>📱 נוח מהנייד</span><span>🎯 מותאם לעסק שלך</span></div>
+        <button class="cta" id="startBtn">בואי נתחיל
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+        </button>
+        <p class="note" id="resumeNote" hidden>שמרתי את מה שמילאת. אפשר להמשיך מאיפה שעצרת.</p>
+      </div>
+      <div class="stage" aria-hidden="true">
+        <div class="arch"></div>
+        <img class="photo" id="photoImg" src="assets/mali.png" alt="" hidden>
+        <svg class="ph" id="photoPh" viewBox="0 0 200 250" preserveAspectRatio="xMidYMax meet"><path d="M30 250 C30 170 60 150 100 150 C140 150 170 170 170 250Z" fill="#F7C9DD"/><rect x="72" y="58" width="56" height="78" rx="28" fill="#FBE0EB"/></svg>
+        <svg class="tri t1" style="top:2%;left:2%;width:22%" viewBox="0 0 64 64"><path d="M10 8 L54 32 L10 56Z" fill="#D82878"/></svg>
+        <svg class="tri t2" style="bottom:22%;right:0;width:16%" viewBox="0 0 64 64"><path d="M10 8 L54 32 L10 56Z" fill="#49144F"/></svg>
+        <svg class="tri t3" style="top:40%;left:-2%;width:11%" viewBox="0 0 64 64"><path d="M10 8 L54 32 L10 56Z" fill="#C8C9C9"/></svg>
+        <div class="chip c1">🚀 השקה: 2027<small>תוכנית אישית</small></div>
+        <div class="chip c2">רבעון 1 ← 4<div class="bar-chip"><i style="width:22px"></i><i style="width:34px"></i><i style="width:48px"></i><i style="width:64px"></i></div></div>
+      </div>
+    </div>
+    <div class="how">
+      <div><b>שלב 1</b><strong>ראיון קצר</strong><p>שש שאלות על העסק, רובן בלחיצה.</p></div>
+      <div><b>שלב 2</b><strong>ניתוח</strong><p>התוכנית נבנית לפי השעות והתקציב שיש לך באמת.</p></div>
+      <div><b>שלב 3</b><strong>תוכנית ביד</strong><p>מפת דרכים לשנה ו־30 ימים ראשונים לסמן.</p></div>
+    </div>
+  </section>
+
+  <!-- ===== INTERVIEW ===== -->
+  <section id="v-interview" hidden>
+    <div class="progress">
+      <div class="lbl"><span id="progLbl">שלב 1 מתוך 7</span><span id="progPct">0%</span></div>
+      <div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="progBar"><i></i></div>
+    </div>
+    <form class="card" id="stepCard" novalidate></form>
+  </section>
+
+  <!-- ===== LOADING ===== -->
+  <section id="v-loading" class="loading" hidden aria-live="polite">
+    <div class="loader" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <h2>בונה לך את 2027...</h2>
+    <p id="loadMsg">קוראת את התשובות שלך</p>
+  </section>
+
+  <!-- ===== PLAN ===== -->
+  <section id="v-plan" hidden></section>
+
+  <footer>
+    כלי של <a href="https://lp.vp4.me/ppsm" target="_blank" rel="noopener">מלי אביטבול | MALI Media &amp; Digital</a> · <a href="privacy.html" target="_blank" rel="noopener">מדיניות פרטיות</a>
+  </footer>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+/* ================= CONFIG ================= */
+const CONFIG = {
+  // כתובת ה־Cloudflare Worker אחרי הפריסה. כל עוד ריק, הכלי עובד במצב הדגמה עם מנוע מקומי.
+  workerUrl: "",
+  // מצב חינמי: כתובת ה־Web App של Apps Script. כשמוגדרת, הלידים נשמרים ישירות בגוגל שיטס והתוכנית נבנית מהמנוע המקומי.
+  sheetUrl: "https://script.google.com/macros/s/AKfycbzFt_zYSJNrjx6BGmFcBNyPqsfPmBmr5wn1Vza1JY5MztD4LSmy5C1HQFl_G8Ftd82iJw/exec",
+  sheetToken: "iW-e6Va8NjIjnimthZQnJRrSbXXxYmXt",
+  whatsapp: "972532320777",
+  linksPage: "https://lp.vp4.me/ppsm",
+  goatcounter: "" // אופציונלי: למשל "https://mali2027.goatcounter.com/count"
+};
+
+/* מצב תצוגה: כתובת עם ?preview (או CONFIG.preview) מאפשרת לעבור בין כל השלבים בלי לענות, ולא שומרת ליד */
+const PREVIEW = !!CONFIG.preview || new URLSearchParams(location.search).has("preview");
+const SAMPLE = { field:"ייעוץ ושירותים מקצועיים", offer:"ליווי עסקי לבעלות עסקים קטנים", years:"3 עד 7 שנים", price:"1,000 עד 3,000 ₪",
+  sources:["המלצות מפה לאוזן","אינסטגרם"], ideal:"בעלות עסקים שרוצות לצמוח בלי להישחק", win:"סדרת רילסים שהביאה פניות", pains:["אין לי זמן לתוכן","תלות במפה לאוזן"],
+  goal:"להגדיל הכנסות", income:"20 עד 35 אלף ₪", why:"לעבוד 4 ימים בשבוע", hours:"3 עד 5 שעות", team:"לבד לגמרי",
+  repeatTasks:["תיאום פגישות והודעות ללקוחות","מענה לשאלות שחוזרות בוואטסאפ","הצעות מחיר וחשבוניות"], timeHog:["אדמיניסטרציה וניירת","תוכן ושיווק"], hoursFree:"3 עד 5 שעות",
+  initiatives:["קורס דיגיטלי","כלי או אוטומציה לעסק","ניוזלטר ורשימת תפוצה"], trainings:["AI ואוטומציות","מכירות ושיחות סגירה"],
+  bMarketing:"3,000 עד 10,000 ₪", bTraining:"1,000 עד 3,000 ₪", bTools:"1,000 עד 3,000 ₪",
+  platforms:["אינסטגרם","פייסבוק","ווטסאפ עסקי"], freq:"פעם בשבוע", site:"לא", ads:"ניסיתי בלי הצלחה", weekType:"רוב הזמן בעבודה עם לקוחות", name:"דוגמה" };
+
+/* ================= QUESTIONS ================= */
+const BUDGET_OPTS = {
+  marketing:[["אין תקציב כרגע",0,0],["עד 3,000 ₪",1,3000],["3,000 עד 10,000 ₪",3000,10000],["10,000 עד 30,000 ₪",10000,30000],["מעל 30,000 ₪",30000,null]],
+  training:[["אין תקציב כרגע",0,0],["עד 1,000 ₪",1,1000],["1,000 עד 3,000 ₪",1000,3000],["3,000 עד 8,000 ₪",3000,8000],["מעל 8,000 ₪",8000,null]],
+  tools:[["אין תקציב כרגע",0,0],["עד 1,000 ₪",1,1000],["1,000 עד 3,000 ₪",1000,3000],["3,000 עד 8,000 ₪",3000,8000],["מעל 8,000 ₪",8000,null]]
+};
+const STEPS = [
+  { key:"business", title:"נכיר את העסק", hint:"בלי לחץ, אין תשובות לא נכונות.", qs:[
+    {id:"field", label:"באיזה תחום העסק שלך?", type:"chips", opts:["יופי וטיפוח","אימון, טיפול ובריאות","ייעוץ ושירותים מקצועיים","אוכל, אירועים ועיצוב","מוצרים וחנות","צילום, יצירה ואומנות","אחר"], req:true},
+    {id:"offer", label:"מה את מוכרת? במשפט אחד", type:"text", ph:"למשל: טיפולי פנים מתקדמים לנשים 40+", req:true, max:140},
+    {id:"years", label:"כמה זמן העסק קיים?", type:"chips", opts:["פחות משנה","1 עד 3 שנים","3 עד 7 שנים","יותר מ־7 שנים"], req:true},
+    {id:"price", label:"כמה עולה עסקה ממוצעת אצלך?", type:"chips", opts:["עד 300 ₪","300 עד 1,000 ₪","1,000 עד 3,000 ₪","מעל 3,000 ₪"], req:true}
+  ]},
+  { key:"clients", title:"מאיפה מגיעות הלקוחות?", hint:"אפשר לבחור כמה תשובות.", qs:[
+    {id:"sources", label:"מאיפה מגיעות היום רוב הפניות?", type:"multi", opts:["המלצות מפה לאוזן","אינסטגרם","פייסבוק","גוגל","קמפיינים ממומנים","שיתופי פעולה","קבוצות וקהילות","לקוחות חוזרות"], req:true},
+    {id:"ideal", label:"מי הלקוחה שהכי כיף לך לעבוד איתה?", type:"text", ph:"למשל: בעלות עסקים שרוצות להיראות מקצועיות", max:140}
+  ]},
+  { key:"y2026", title:"מבט אחורה על 2026", hint:"כדי לא לחזור על מה שלא עבד.", qs:[
+    {id:"win", label:"מה הדבר שהכי עבד לך השנה?", type:"text", ph:"למשל: סדרת רילסים שהביאה פניות", max:160},
+    {id:"pains", label:"מה הכי תסכל אותך השנה?", type:"multi", opts:["אין מספיק פניות","אין לי זמן לתוכן","לא ברור לי מה לפרסם","המחירים שלי נמוכים מדי","תלות במפה לאוזן","שחיקה ועומס","פניות לא רלוונטיות"], req:true}
+  ]},
+  { key:"y2027", title:"החלום ל־2027", hint:"נבחר מטרה אחת מרכזית. פוקוס מנצח.", qs:[
+    {id:"goal", label:"מה המטרה המרכזית שלך לשנה הבאה?", type:"chips", opts:["להגדיל הכנסות","להעלות מחירים","להשיק מוצר או שירות חדש","לבנות נוכחות דיגיטלית חזקה","לעבוד פחות ולהרוויח אותו דבר","לגדול ולגייס צוות"], req:true},
+    {id:"income", label:"יעד הכנסה חודשי שהיה משמח אותך", type:"chips", opts:["עד 10 אלף ₪","10 עד 20 אלף ₪","20 עד 35 אלף ₪","35 עד 60 אלף ₪","מעל 60 אלף ₪"], req:true},
+    {id:"why", label:"מה ישתנה לך בחיים אם זה יקרה?", type:"text", ph:"למשל: אוכל לעבוד 4 ימים בשבוע", max:160}
+  ]},
+  { key:"resources", title:"משאבים, בכנות", hint:"תוכנית טובה בנויה על הזמן שיש באמת.", qs:[
+    {id:"hours", label:"כמה שעות בשבוע את יכולה להקדיש לשיווק?", type:"chips", opts:["עד שעתיים","3 עד 5 שעות","6 עד 10 שעות","יותר מ־10 שעות"], req:true},
+    {id:"team", label:"עם מי את עובדת?", type:"chips", opts:["לבד לגמרי","יש לי עוזרת או פרילנסרית","צוות קטן"], req:true}
+  ]},
+  { key:"improve", title:"ייעול ושדרוג העסק", hint:"היום יש כלים זמינים שחוסכים שעות. בואי נבין איפה הכי כדאי להתחיל.", qs:[
+    {id:"repeatTasks", label:"איזו משימה חוזרת על עצמה אצלך בעסק ותרצי לייעל?", type:"multi", opts:["תיאום פגישות והודעות ללקוחות","מענה לשאלות שחוזרות בוואטסאפ","הצעות מחיר וחשבוניות","יצירת תוכן ופרסום","מעקב אחרי פניות ולקוחות","גבייה ותשלומים","הסברים זהים ללקוחות שוב ושוב","ניהול יומן וסדרי עדיפויות","אחר","אין משימה מסוימת"], req:true},
+    {id:"timeHog", label:"מה דורש ממך הכי הרבה שעות עבודה היום?", type:"multi", opts:["עבודה מול לקוחות","תוכן ושיווק","אדמיניסטרציה וניירת","מענה להודעות ופניות","פגישות היכרות ומכירות","הכנת חומרים והצעות","ללמוד כלים חדשים"], req:true},
+    {id:"hoursFree", label:"כמה שעות בשבוע היית רוצה לפנות לעצמך?", type:"chips", opts:["שעתיים","3 עד 5 שעות","6 עד 10 שעות","יותר מ־10 שעות"], req:true}
+  ]},
+  { key:"growth", title:"מהלכים חדשים והדרכות", hint:"לא חייבים הכול. נסמן מה מעניין אותך, ונשלב בתוכנית בסדר הנכון.", qs:[
+    {id:"initiatives", label:"אילו מהלכים חדשים את שוקלת ל־2027?", type:"multi", opts:["קורס דיגיטלי","כלי או אוטומציה לעסק","סדנאות והרצאות","ליווי קבוצתי","מנוי או קהילה בתשלום","מוצר דיגיטלי (מדריך, תבניות)","אתר או דף נחיתה חדש","ניוזלטר ורשימת תפוצה","שיתופי פעולה","שימוש ב־AI בעבודה","לא בטוחה עדיין"]},
+    {id:"trainings", label:"אילו הדרכות היית שוקלת עבור העסק?", type:"multi", opts:["שיווק ותוכן","מכירות ושיחות סגירה","פרסום ממומן","AI ואוטומציות","תמחור וניהול כספים","ניהול זמן וארגון","מיתוג ואימג'","צילום ועריכת וידאו","ניהול צוות","כנס מקצועי בתחום","אין כרגע"]}
+  ]},
+  { key:"budget2027", title:"התקציב ל־2027", hint:"נכנסים לשנה עם תקציב ידוע. סכומים שנתיים, בקירוב.", qs:[
+    {id:"bMarketing", label:"שיווק ופרסום, לשנה כולה", type:"chips", opts:BUDGET_OPTS.marketing.map(o=>o[0]), req:true},
+    {id:"bTraining", label:"הדרכות וכנסים, לשנה כולה", type:"chips", opts:BUDGET_OPTS.training.map(o=>o[0]), req:true},
+    {id:"bTools", label:"כלים ופלטפורמות (מנויים, מערכות, אתר), לשנה כולה", type:"chips", opts:BUDGET_OPTS.tools.map(o=>o[0]), req:true}
+  ]},
+  { key:"digital", title:"הנוכחות הדיגיטלית", hint:"איפה את נמצאת היום.", qs:[
+    {id:"platforms", label:"איפה את פעילה?", type:"multi", opts:["אינסטגרם","פייסבוק","טיקטוק","לינקדאין","ווטסאפ עסקי","יוטיוב","אף אחד מאלה"], req:true},
+    {id:"freq", label:"כל כמה זמן את מעלה תוכן?", type:"chips", opts:["כמעט לא","פעם בשבוע","2 עד 3 פעמים בשבוע","כמעט כל יום"], req:true},
+    {id:"site", label:"יש לך אתר או דף נחיתה?", type:"chips", opts:["כן","לא","בבנייה"], req:true},
+    {id:"ads", label:"ניסית קידום ממומן?", type:"chips", opts:["אף פעם","ניסיתי בלי הצלחה","מריצה באופן קבוע"], req:true}
+  ]},
+  { key:"week", title:"ושאלה אחרונה", hint:"איך נראה שבוע רגיל שלך היום?", qs:[
+    {id:"weekType", label:"איזה משפט הכי מתאר את השבוע שלך?", type:"chips", opts:["רוב הזמן בעבודה עם לקוחות","מאוזן בין עבודה לשיווק","רוב הזמן מחפשת לקוחות","כאוטי, כל שבוע אחרת"], req:true},
+    {id:"weekNote", label:"משהו נוסף שחשוב שאדע?", type:"text", ph:"לא חובה", max:200}
+  ]},
+  { key:"lead", title:"התוכנית שלך כמעט מוכנה ✨", hint:"לאן לשלוח לך עדכונים וכלים נוספים?", lead:true, qs:[
+    {id:"name", label:"שם פרטי", type:"text", inputType:"text", req:true, max:40, auto:"given-name"},
+    {id:"phone", label:"מספר וואטסאפ", type:"text", inputType:"tel", req:true, max:20, auto:"tel", ph:"05X-XXXXXXX"},
+    {id:"email", label:"אימייל", type:"text", inputType:"email", req:true, max:80, auto:"email"}
+  ]}
+];
+
+/* ================= STATE ================= */
+const LS_KEY = "mali2027_v2" + (PREVIEW ? "_preview" : "");
+let state = { step:0, a:{} };
+function save(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(state)); }catch(e){} }
+function load(){ try{ const s = JSON.parse(localStorage.getItem(LS_KEY)||"null"); if(s && s.a) state = s; }catch(e){} }
+const EXCL = ["אף אחד מאלה","אין משימה מסוימת","לא בטוחה עדיין","אין כרגע"];
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function track(ev){ try{ if(CONFIG.goatcounter && navigator.sendBeacon){ navigator.sendBeacon(CONFIG.goatcounter+"?p=/event/"+ev+"&e=true"); } }catch(e){} }
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.hidden=false; clearTimeout(toast._t); toast._t=setTimeout(()=>t.hidden=true,2600); }
+function show(id){ ["#v-welcome","#v-interview","#v-loading","#v-plan"].forEach(v=>$(v).hidden = v!==id); window.scrollTo({top:0,behavior:"smooth"}); }
+
+/* brand assets: show real logo / photo if present */
+(function assets(){
+  const li=$("#logoImg"); li.onload=()=>{li.hidden=false;$("#logoFallback").hidden=true}; if(li.complete && li.naturalWidth) li.onload();
+  const pi=$("#photoImg"); pi.onload=()=>{pi.hidden=false;$("#photoPh").hidden=true}; if(pi.complete && pi.naturalWidth) pi.onload();
+  document.querySelectorAll("#heroTitle .w").forEach((w,i)=>w.style.animationDelay=(0.15+i*0.09)+"s");
+})();
+
+/* ================= INTERVIEW RENDER ================= */
+function renderStep(){
+  const st = STEPS[state.step], total = STEPS.length;
+  const pct = Math.round((state.step)/total*100);
+  $("#progLbl").textContent = `שלב ${state.step+1} מתוך ${total}`;
+  $("#progPct").textContent = pct+"%";
+  $("#progBar i").style.width = pct+"%"; $("#progBar").setAttribute("aria-valuenow",pct);
+  let h = `<div class="step-k">${st.lead ? "רגע לפני התוכנית" : "שלב "+(state.step+1)}</div><h2>${st.title}</h2><p class="hint">${st.hint}</p>`;
+  st.qs.forEach(q=>{
+    const v = state.a[q.id];
+    if(q.type==="chips"||q.type==="multi"){
+      h += `<div class="q" role="group" aria-labelledby="ql_${q.id}"><span class="ql" id="ql_${q.id}">${q.label}</span>${q.type==="multi"?'<div class="sub">אפשר לבחור כמה</div>':""}<div class="chips">`;
+      q.opts.forEach(o=>{
+        const on = q.type==="multi" ? (Array.isArray(v)&&v.includes(o)) : v===o;
+        h += `<button type="button" data-q="${q.id}" data-m="${q.type==="multi"?1:0}" aria-pressed="${on}">${esc(o)}</button>`;
+      });
+      h += `</div></div>`;
+    } else {
+      const it = q.inputType||"text";
+      const big = !st.lead && (q.max||0) > 150;
+      h += `<div class="q"><label for="f_${q.id}">${q.label}${q.req?"":' <span class="sub" style="display:inline">(לא חובה)</span>'}</label>`+
+        (big ? `<textarea id="f_${q.id}" data-q="${q.id}" maxlength="${q.max}" placeholder="${esc(q.ph||"")}">${esc(v||"")}</textarea>`
+             : `<input id="f_${q.id}" data-q="${q.id}" type="${it}" maxlength="${q.max||120}" placeholder="${esc(q.ph||"")}" value="${esc(v||"")}" ${q.auto?`autocomplete="${q.auto}"`:""} ${it==="tel"?'inputmode="tel" dir="ltr" style="text-align:right"':""}>`)+`</div>`;
+    }
+  });
+  if(st.lead){
+    h += `<input type="text" id="f_website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">`;
+    h += `<label class="consent"><input type="checkbox" id="consent" ${state.a.consent?"checked":""}><span>אני מאשרת לקבל ממלי אביטבול דיוור: תוכן, כלים, עדכונים והצעות בוואטסאפ ובאימייל. אפשר להסיר בכל עת. <a href="privacy.html" target="_blank" rel="noopener">מדיניות פרטיות</a></span></label>`;
+  }
+  h += `<div class="err" id="err" hidden></div><div class="nav"><button type="button" class="ghost" id="backBtn">${state.step===0?"לעמוד הפתיחה":"→ חזרה"}</button><button type="submit" class="cta" id="nextBtn">${st.lead?"לתוכנית שלי":"המשך"} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button></div>`;
+  const card = $("#stepCard"); card.innerHTML = h;
+  card.querySelectorAll(".chips button").forEach(b=>b.addEventListener("click",()=>{
+    const id=b.dataset.q, multi=b.dataset.m==="1", val=b.textContent;
+    if(multi){
+      let arr = Array.isArray(state.a[id]) ? state.a[id].slice() : [];
+      const none = EXCL.includes(val);
+      if(arr.includes(val)) arr = arr.filter(x=>x!==val);
+      else arr = none ? [val] : arr.filter(x=>!EXCL.includes(x)).concat(val);
+      state.a[id]=arr;
+      b.parentElement.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed", arr.includes(x.textContent)));
+    } else {
+      state.a[id]=val;
+      b.parentElement.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed", x===b));
+    }
+    save();
+  }));
+  card.querySelectorAll("input[data-q],textarea[data-q]").forEach(i=>i.addEventListener("input",()=>{state.a[i.dataset.q]=i.value; save();}));
+  const hp=$("#f_website"); if(hp) hp.addEventListener("input",()=>{state.a.website=hp.value;});
+  const c=$("#consent"); if(c) c.addEventListener("change",()=>{state.a.consent=c.checked; save();});
+  $("#backBtn").onclick=()=>{ if(state.step===0){show("#v-welcome");} else {state.step--; save(); renderStep(); window.scrollTo({top:0,behavior:"smooth"});} };
+  card.onsubmit=e=>{e.preventDefault(); next();};
+  const first = card.querySelector("input,button"); if(first && state.step>0) first.focus({preventScroll:true});
+}
+
+function validate(st){
+  if(PREVIEW) return "";
+  for(const q of st.qs){
+    const v = state.a[q.id];
+    if(q.req && (v==null || (Array.isArray(v)? !v.length : !String(v).trim()))) return `צריך לענות על: ${q.label}`;
+  }
+  if(st.lead){
+    const ph = String(state.a.phone||"").replace(/[^\d+]/g,"");
+    if(!/^(\+?972|0)5\d{8}$/.test(ph)) return "נראה שמספר הוואטסאפ לא תקין. למשל: 050-1234567";
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(state.a.email||"").trim())) return "נראה שהאימייל לא תקין";
+    if(!state.a.consent) return "כדי לקבל את התוכנית צריך לאשר את תנאי הפרטיות";
+  }
+  return "";
+}
+function next(){
+  const st = STEPS[state.step], msg = validate(st), err=$("#err");
+  if(msg){ err.textContent=msg; err.hidden=false; return; }
+  track("step-"+st.key);
+  if(state.step < STEPS.length-1){ state.step++; save(); renderStep(); window.scrollTo({top:0,behavior:"smooth"}); }
+  else generate();
+}
+
+$("#startBtn").onclick=()=>{ track("start"); show("#v-interview"); renderStep(); };
+
+/* ================= GENERATION ================= */
+const LOAD_MSGS = ["קוראת את התשובות שלך","ממפה מה עבד לך ב־2026","בונה מטרה אחת ברורה","מחלקת את השנה לרבעונים","מתאימה את הקצב לשעות שיש לך","ממפה איפה אפשר לייעל","בונה את תקציב 2027","מסדרת לך 30 ימים ראשונים"];
+async function generate(){
+  show("#v-loading"); track("lead");
+  let i=0; const lm=$("#loadMsg"); lm.textContent=LOAD_MSGS[0];
+  const timer=setInterval(()=>{ i=(i+1)%LOAD_MSGS.length; lm.textContent=LOAD_MSGS[i]; },1800);
+  const answers = {...state.a}; delete answers.consent;
+  let plan=null, demo=false;
+  if(PREVIEW){ for(const k in SAMPLE){ const v=state.a[k]; if(v==null || v==="" || (Array.isArray(v)&&!v.length)) state.a[k]=SAMPLE[k]; } }
+  if(CONFIG.workerUrl && !PREVIEW){
+    try{
+      const ctrl = new AbortController(); const to=setTimeout(()=>ctrl.abort(),60000);
+      const r = await fetch(CONFIG.workerUrl,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({answers, consent:!!state.a.consent}),signal:ctrl.signal});
+      clearTimeout(to);
+      if(r.status===429){ clearInterval(timer); show("#v-interview"); renderStep(); const e=$("#err"); e.textContent="הגעת למספר התוכניות המקסימלי להיום. אפשר לנסות שוב מחר 💜"; e.hidden=false; return; }
+      if(r.ok){ const j=await r.json(); if(j && j.plan && j.plan.quarters) plan=j.plan; }
+    }catch(e){}
+  } else { demo = !CONFIG.sheetUrl; if(CONFIG.sheetUrl && !PREVIEW) await saveLead(state.a); }
+  if(!plan){ plan = localPlan(state.a); }
+  else { const lp=localPlan(state.a); ["efficiency","moves","training","trainingNote","budget"].forEach(k=>{ if(!plan[k]) plan[k]=lp[k]; }); }
+  await new Promise(r=>setTimeout(r, demo?3200:300));
+  clearInterval(timer);
+  state.plan=plan; state.done={}; save();
+  renderPlan(plan, demo); track("plan");
+}
+
+/* ---------- free mode: save the lead straight to Google Sheets ---------- */
+function leadPayload(a){
+  const j = v => Array.isArray(v) ? v.join(", ") : (v || "");
+  return { token: CONFIG.sheetToken, name:a.name, phone:a.phone, email:a.email, consent:!!a.consent,
+    field:a.field, offer:a.offer, goal:a.goal, income:a.income,
+    repeatTasks:j(a.repeatTasks), timeHog:j(a.timeHog), hoursFree:a.hoursFree,
+    initiatives:j(a.initiatives), trainings:j(a.trainings),
+    bMarketing:a.bMarketing, bTraining:a.bTraining, bTools:a.bTools, website:a.website||"" };
+}
+async function saveLead(a){
+  try{
+    const ctrl = new AbortController(); const to = setTimeout(()=>ctrl.abort(), 8000);
+    await fetch(CONFIG.sheetUrl, { method:"POST", mode:"no-cors", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(leadPayload(a)), signal: ctrl.signal });
+    clearTimeout(to);
+  }catch(e){}
+}
+
+/* ---------- local rule-based engine (demo + fallback) ---------- */
+function localPlan(a){
+  const name=(a.name||"").trim()||"את";
+  const hoursMap={"עד שעתיים":2,"3 עד 5 שעות":4,"6 עד 10 שעות":8,"יותר מ־10 שעות":12};
+  const H=hoursMap[a.hours]||4;
+  const budget=a.bMarketing||"אין תקציב כרגע", noBudget=budget==="אין תקציב כרגע", bigBudget=/10,000 עד 30,000|מעל 30,000/.test(budget);
+  const plats=(a.platforms||[]).filter(p=>p!=="אף אחד מאלה");
+  const main = plats.includes("אינסטגרם")?"אינסטגרם":(plats[0]||"אינסטגרם");
+  const pains=a.pains||[], src=a.sources||[];
+  const lowFreq = a.freq==="כמעט לא"||a.freq==="פעם בשבוע";
+  const offer=(a.offer||"").trim();
+  const ideal=(a.ideal||"").trim();
+  const G=a.goal||"להגדיל הכנסות";
+  const contentPerWeek = H<=2?2:H<=5?3:H<=10?4:5;
+
+  const Q = {
+    "להגדיל הכנסות":[
+      ["בסיס חזק","לחדד הצעה אחת מרכזית", [`לנסח הצעה אחת ברורה: מה ${offer||"השירות שלך"} נותן, למי ובכמה`, "לאסוף 5 המלצות כתובות או בווידאו מלקוחות מרוצות", `להגדיר 3 נושאי תוכן קבועים ב${main}`], "הצעה מנוסחת, דף מחירים מעודכן ו־5 המלצות"],
+      ["מנוע פניות","תוכן שמביא פניות", [`${contentPerWeek} תכנים בשבוע, לפחות אחד מהם וידאו`, noBudget?"שיתוף פעולה חודשי עם עסק משלים":"קמפיין ממומן ראשון בתקציב קטן לבדיקה", "תסריט קבוע למענה על פניות בוואטסאפ"], "זרם פניות קבוע בכל שבוע, לא רק מהמלצות"],
+      ["הגדלה","להכפיל את מה שעובד", ["לזהות את 3 התכנים שהביאו הכי הרבה פניות ולעשות מהם סדרה", bigBudget?"להגדיל תקציב לקמפיין שהוכיח את עצמו":"להוסיף שיתוף פעולה או לייב משותף בחודש", "להציע ללקוחות קיימות שירות המשך או חבילה"], "גידול של עסקאות בחודש לעומת רבעון 1"],
+      ["מיצוי ונאמנות","לקוחות שחוזרות וממליצות", ["מבצע לקוחות חוזרות לקראת סוף השנה", "תוכנית חבר מביאה חבר עם הטבה פשוטה", "סיכום שנה ובניית התוכנית ל־2028"], "יעד ההכנסה החודשי מתקרב או מושג"]
+    ],
+    "להעלות מחירים":[
+      ["ערך לפני מחיר","לבנות את ההצדקה", ["לרשום מה הלקוחות מקבלות בפועל, כולל מה שהן לא רואות", "לאסוף המלצות שמדברות על תוצאה ולא רק על חוויה", "לבנות חבילת פרימיום אחת עם ערך מוסף ברור"], "חבילת פרימיום מנוסחת ו־5 המלצות תוצאה"],
+      ["סמכות","להיראות כמו המומחית בתחום", [`${contentPerWeek} תכנים בשבוע: טיפים מקצועיים, מאחורי הקלעים ותוצאות`, "לפרסם סיפור לקוחה אחד מלא בכל חודש", "הרצאה, לייב או סדנה קטנה אחת ברבעון"], "יותר פניות שמגיעות כבר מוכנות לשלם"],
+      ["מעבר למחיר חדש","להעלות בצורה חכמה", ["להודיע ללקוחות קיימות מראש ולתת להן חלון במחיר הישן", "מחיר חדש לכל לקוחה חדשה מתחילת הרבעון", "לעקוב: כמה פניות נסגרות במחיר החדש"], "המחיר החדש פעיל לכל הלקוחות החדשות"],
+      ["פרימיום","שכבת יוקרה", ["להשיק שירות VIP או ליווי מורחב", "לשמור על קשר עם לקוחות פרימיום בתוכן ייעודי", "לבדוק את הרווח לשעה לעומת תחילת השנה"], "רווח גבוה יותר לשעת עבודה"]
+    ],
+    "להשיק מוצר או שירות חדש":[
+      ["אימות","לבדוק שיש ביקוש", ["5 שיחות עם לקוחות פוטנציאליות על הבעיה שהמוצר פותר", "לנסח את ההבטחה של המוצר במשפט אחד", "רשימת המתנה פשוטה עם דף נחיתה"], "לפחות 20 נשים ברשימת ההמתנה"],
+      ["מכירה מוקדמת","למכור לפני שבונים הכל", ["הצעת השקה לרשימת ההמתנה במחיר מיוחד", `תוכן מאחורי הקלעים של הבנייה ב${main}`, "קבוצת בטא קטנה עם ליווי צמוד"], "קבוצת לקוחות ראשונה ששילמה"],
+      ["השקה","השקה רשמית", ["שבועיים של תוכן חימום לפני ההשקה", noBudget?"שיתופי פעולה עם 3 עסקים משלימים":"קמפיין השקה ממומן", "לייב או אירוע השקה"], "ההשקה הרשמית בוצעה ויש מכירות"],
+      ["שיפור","ללמוד מהלקוחות", ["משוב מכל לקוחה וסיפורי הצלחה", "לשפר את המוצר לפי המשוב", "להפוך את המוצר להצעה קבועה בעסק"], "מוצר יציב עם המלצות ומחזור מכירה קבוע"]
+    ],
+    "לבנות נוכחות דיגיטלית חזקה":[
+      ["תשתית","פרופיל שמוכר", [`לסדר את הפרופיל ב${main}: תמונה, תיאור והדגשות`, "3 עמודי תוכן קבועים שמגדירים אותך", a.site==="כן"?"לעדכן את האתר עם המלצות ותוצאות":"דף נחיתה פשוט עם קישור לוואטסאפ"], "פרופיל ברור שמסביר תוך 3 שניות מה את עושה"],
+      ["עקביות","תוכן קבוע ואותנטי", [`${contentPerWeek} תכנים בשבוע, לפחות שניים וידאו`, "יום צילום אחד בחודש שמכסה את כל החודש", "מאחורי הקלעים, הומור ותוכן מקצועי באיזון"], "12 שבועות ברצף בלי לפספס"],
+      ["חשיפה","להגיע לקהל חדש", ["שיתוף פעולה או לייב משותף בכל חודש", "סדרת רילסים על השאלות הכי נפוצות בתחום", noBudget?"להשתתף בקהילות ולתת ערך":"קידום ממומן לתוכן שכבר הצליח"], "גידול עקבי בעוקבות רלוונטיות ובפניות"],
+      ["המרה","לחבר בין תוכן לכסף", ["קריאה לפעולה ברורה בכל תוכן", "מגנט לידים קטן: מדריך או צ'קליסט", "מעקב חודשי: מאיפה הגיעה כל לקוחה"], "יותר מחצי מהפניות מגיעות מהדיגיטל"]
+    ],
+    "לעבוד פחות ולהרוויח אותו דבר":[
+      ["מיפוי","לאן הזמן הולך", ["לתעד שבועיים: כמה זמן כל משימה לוקחת", "לזהות 3 משימות שאפשר לבטל, לאחד או להאציל", "לחשב רווח לשעת עבודה לכל שירות"], "תמונה ברורה של הזמן והרווח"],
+      ["חבילות","פחות עסקאות קטנות, יותר חבילות", ["לאחד שירותים לחבילות במחיר גבוה יותר", "תבניות להודעות, הצעות מחיר ותיאום", "לקבוע ימים קבועים ללקוחות וימים לעסק"], "שעות עבודה מוגדרות בשבוע"],
+      ["אוטומציה","לתת לכלים לעבוד", ["מערכת תיאום פגישות אוטומטית", "מענה אוטומטי בוואטסאפ לשאלות נפוצות", "תכנון תוכן חודשי מראש עם עזרת AI"], "חיסכון של כמה שעות בכל שבוע"],
+      ["האצלה","לשחרר", [a.team==="לבד לגמרי"?"לבדוק עזרה של כמה שעות בחודש":"להעביר משימות שגרתיות לצוות", "לוותר על שירות או לקוחה שלא משתלמים", "לקבוע יום חופש קבוע בשבוע"], "אותה הכנסה בפחות שעות"]
+    ],
+    "לגדול ולגייס צוות":[
+      ["תהליכים","לכתוב את העסק", ["לתעד איך כל שירות מתבצע, צעד אחר צעד", "לזהות מה רק את יכולה לעשות ומה אפשר להעביר", "לבדוק את הרווחיות שתאפשר לשלם לעובדת"], "מסמך תהליכים בסיסי ותקציב לגיוס"],
+      ["גיוס ראשון","הצטרפות לצוות", ["להגדיר תפקיד ברור ושעות", "לפרסם ברשת ובקהילות שלך", "תקופת ניסיון עם יעדים ברורים"], "עובדת או פרילנסרית ראשונה בצוות"],
+      ["הטמעה","שהצוות יעבוד בלעדייך", ["פגישת צוות שבועית קצרה", "להעביר בהדרגה לקוחות או משימות", "מדדים פשוטים לכל תפקיד"], "שבוע שלם שהעסק עובד בלי שאת בכל משימה"],
+      ["צמיחה","להגדיל את הקיבולת", [`להגביר שיווק ב${main} כי יש מי שתטפל בעוד לקוחות`, bigBudget?"קמפיין ממומן לגידול":"שיתופי פעולה וחבר מביאה חבר", "תכנון הגיוס הבא ל־2028"], "יותר לקוחות בחודש בלי להוסיף לך שעות"]
+    ]
+  }[G] || [];
+
+  const metricsBy = {
+    "להגדיל הכנסות":[["פניות בשבוע","כמה פניות חדשות מגיעות"],["אחוז סגירה","מכל 10 פניות, כמה הופכות ללקוחות"],["הכנסה חודשית",`יעד: ${a.income||""}`]],
+    "להעלות מחירים":[["מחיר ממוצע לעסקה","לעומת היום"],["אחוז סגירה במחיר החדש","שלא יירד מתחת לחצי"],["רווח לשעה","כמה את מרוויחה על כל שעת עבודה"]],
+    "להשיק מוצר או שירות חדש":[["רשימת המתנה","כמה נרשמו לפני ההשקה"],["מכירות בהשקה","כמה רכשו בחודש הראשון"],["משוב","כמה המלצות מהמוצר החדש"]],
+    "לבנות נוכחות דיגיטלית חזקה":[["תכנים בשבוע",`יעד: ${contentPerWeek}`],["פניות מהדיגיטל","כמה הגיעו מהרשתות"],["עוקבות רלוונטיות","גידול חודשי"]],
+    "לעבוד פחות ולהרוויח אותו דבר":[["שעות עבודה בשבוע","לעומת היום"],["רווח לשעה","שיעלה בכל רבעון"],["הכנסה חודשית","שתישאר יציבה או תעלה"]],
+    "לגדול ולגייס צוות":[["לקוחות בחודש","לעומת היום"],["שעות שלך בתפעול","שירדו בהדרגה"],["רווח חודשי","אחרי עלות הצוות"]]
+  }[G];
+
+  const pos = offer
+    ? `${offer}${ideal?`, בשביל ${ideal}`:""}. ${G==="להעלות מחירים"?"שירות פרימיום שמבוסס על תוצאה":"עם גישה אישית ותוצאה שאפשר לראות"}.`
+    : `אני עוזרת ${ideal?"ל"+ideal:"ללקוחות שלי"} להשיג תוצאה ברורה, בדרך אישית ומקצועית.`;
+
+  // weekly rhythm in minutes
+  const total=H*60;
+  const parts = [
+    ["יצירת תוכן", .40, `${contentPerWeek} תכנים, עדיף לצלם ברצף ביום אחד`],
+    ["מענה ופולואפ", .25, "לחזור לכל פנייה תוך 24 שעות"],
+    [noBudget?"שיתופי פעולה וקהילות":"קמפיינים ושיתופי פעולה", .20, noBudget?"קשר עם עסק משלים או קהילה":"בדיקת קמפיין ושיתוף פעולה"],
+    ["מדידה ותכנון", .15, "15 דקות בסוף השבוע: מה עבד?"]
+  ];
+  const weekly = parts.map(([t,p,n])=>({task:t,minutes:Math.max(15,Math.round(total*p/15)*15),note:n}));
+
+  const riskPool=[];
+  if(pains.includes("אין לי זמן לתוכן")||H<=2) riskPool.push(["אין זמן לתוכן","לצלם פעם בחודש ביום אחד את כל התוכן, ולתזמן מראש."]);
+  if(pains.includes("תלות במפה לאוזן")||(src.length<=2&&src.includes("המלצות מפה לאוזן"))) riskPool.push(["תלות בהמלצות","להוסיף ערוץ פניות שני שאת שולטת בו, ולמדוד אותו כל חודש."]);
+  if(pains.includes("שחיקה ועומס")) riskPool.push(["שחיקה","לקבוע בלוק זמן קבוע לשיווק ולא יותר. עדיף קצב קטן ועקבי."]);
+  if(pains.includes("לא ברור לי מה לפרסם")) riskPool.push(["תקיעות בתוכן","3 נושאים קבועים ורשימה של 30 רעיונות מראש מהשאלות של הלקוחות."]);
+  if(pains.includes("המחירים שלי נמוכים מדי")) riskPool.push(["מחיר נמוך","לעדכן מחיר ללקוחות חדשות בלבד ולבנות חבילה עם ערך מוסף."]);
+  if(a.ads==="ניסיתי בלי הצלחה" && !noBudget) riskPool.push(["קמפיינים שלא מחזירים","להתחיל מתוכן שכבר הצליח אורגנית, ולבדוק בתקציב קטן לפני הגדלה."]);
+  riskPool.push(["לאבד פוקוס באמצע השנה","בתחילת כל רבעון לחזור לתוכנית הזו ולבחור רק 3 פעולות."]);
+  riskPool.push(["לנסות הכל בבת אחת","פלטפורמה מרכזית אחת. רק כשהיא עובדת מוסיפים עוד."]);
+  const risks = riskPool.slice(0,3).map(([risk,fix])=>({risk,fix}));
+
+  const first30=[
+    {week:"שבוע 1", tasks:["לבחור מטרה אחת לרבעון ולכתוב אותה במקום שרואים", "לחסום ביומן את שעות השיווק הקבועות", offer?"לנסח מחדש את ההצעה במשפט אחד":"לנסח את ההצעה המרכזית במשפט אחד"]},
+    {week:"שבוע 2", tasks:[`לסדר את הפרופיל ב${main}`, "לבקש המלצה מ־3 לקוחות מרוצות", "לרשום 20 רעיונות לתוכן מהשאלות של הלקוחות"]},
+    {week:"שבוע 3", tasks:["יום צילום ראשון: לפחות 4 תכנים", "לפרסם לפי הקצב השבועי שבתוכנית", noBudget?"לפנות לעסק משלים אחד לשיתוף פעולה":"להגדיר קמפיין בדיקה קטן"]},
+    {week:"שבוע 4", tasks:["לבדוק: כמה פניות הגיעו ומאיפה", "לשמור מה עבד ולוותר על מה שלא", "לתכנן את החודש הבא לפי התוצאות"]}
+  ];
+
+
+  /* ---- שיפור וייעול ---- */
+  const TASKS={
+    "תיאום פגישות והודעות ללקוחות":["מערכת תיאום שבה הלקוחה קובעת לבד, עם תזכורת אוטומטית יום לפני","לבחור כלי תיאום פגישות ולחבר אותו ליומן"],
+    "מענה לשאלות שחוזרות בוואטסאפ":["תשובות מוכנות ומענה אוטומטי בוואטסאפ עסקי לשאלות הנפוצות","לרשום את 10 השאלות שהכי חוזרות ולכתוב לכל אחת תשובה טובה אחת"],
+    "הצעות מחיר וחשבוניות":["תבנית אחת להצעת מחיר ומערכת חשבוניות שמפיקה ושולחת בלחיצה","לבנות תבנית הצעת מחיר אחת שמתאימה לרוב הפניות"],
+    "יצירת תוכן ופרסום":["יום צילום חודשי, תזמון פוסטים מראש ו־AI לטיוטות ולרעיונות","לקבוע ביומן יום צילום אחד בחודש"],
+    "מעקב אחרי פניות ולקוחות":["גיליון או CRM פשוט: כל פנייה נרשמת עם תאריך לחזרה","לפתוח גיליון עם 5 עמודות: שם, מקור, תאריך, סטטוס, מתי לחזור"],
+    "גבייה ותשלומים":["קישור תשלום קבוע ותזכורות גבייה אוטומטיות","להפיק קישור תשלום אחד ולשלוח אותו עם כל הצעה"],
+    "הסברים זהים ללקוחות שוב ושוב":["סרטון או מדריך קצר שנשלח אוטומטית, ומאגר שאלות ותשובות","להקליט סרטון הסבר אחד של 3 דקות על השאלה הכי חוזרת"],
+    "ניהול יומן וסדרי עדיפויות":["ימים קבועים: ימים ללקוחות, בלוק לשיווק ובלוק לאדמיניסטרציה","לצבוע את היומן לשבוע הבא לפי 3 סוגי זמן"],
+    "אחר":["לתעד שבוע אחד את המשימה ולחפש בה את החלק שחוזר על עצמו","לרשום את השלבים של המשימה ולסמן מה אפשר להפוך לתבנית"]
+  };
+  const HOG={
+    "עבודה מול לקוחות":"הזמן שלך הוא המוצר. חבילות, ליווי קבוצתי או מוצר דיגיטלי מנתקים בין ההכנסה לשעות.",
+    "תוכן ושיווק":"תוכן בבאצ'ים, תבניות קבועות ו־AI לטיוטות חוסכים את רוב הזמן.",
+    "אדמיניסטרציה וניירת":"זה החלק הראשון לאוטומציה או להאצלה. כמה שעות עזרה בחודש משתלמות כאן.",
+    "מענה להודעות ופניות":"תשובות מוכנות, מענה אוטומטי ושעות מענה קבועות במקום זמינות כל היום.",
+    "פגישות היכרות ומכירות":"שאלון קצר או שיחת סינון לפני פגישה, כדי לפגוש רק פניות רלוונטיות.",
+    "הכנת חומרים והצעות":"ספריית תבניות לשימוש חוזר: הצעות, מצגות, הודעות.",
+    "ללמוד כלים חדשים":"לבחור 2 כלים בלבד לשנה ולהעמיק בהם, במקום לנסות הכול."
+  };
+  const rt=(a.repeatTasks||[]).filter(t=>TASKS[t]);
+  const improvements=rt.slice(0,5).map(t=>({area:t,how:TASKS[t][0],first:TASKS[t][1]}));
+  const hogs=(a.timeHog||[]).filter(x=>HOG[x]).map(x=>({area:x,insight:HOG[x]}));
+  const efficiency={
+    goal: a.hoursFree?`לפנות ${a.hoursFree} בשבוע עד סוף Q2`:"לפנות זמן קבוע בכל שבוע",
+    hogs, improvements,
+    note: improvements.length?"מתחילים ממשימה אחת. רק כשהיא עובדת לבד, עוברים לבאה.":"גם בלי משימה מסוימת, כדאי לתעד שבוע עבודה אחד ולראות לאן הולכות השעות."
+  };
+
+  /* ---- מהלכים חדשים ---- */
+  const MOVES={
+    "קורס דיגיטלי":["הכנסה שלא תלויה בשעות שלך. מתאים לידע שאת מסבירה שוב ושוב","5 שיחות עם לקוחות על מה היו רוצות ללמוד, ורשימת המתנה","אימות ב־Q1, בנייה ב־Q2, השקה ב־Q3"],
+    "כלי או אוטומציה לעסק":["מוריד עומס חוזר ומשחרר שעות כבר מהחודש הראשון", rt[0]?`לבנות אוטומציה אחת ל"${rt[0]}"`:"לבחור משימה חוזרת אחת ולבנות לה אוטומציה","Q1"],
+    "סדנאות והרצאות":["מוכרת ידע לכמה אנשים בבת אחת ובונה סמכות","סדנה אחת קטנה כבדיקת ביקוש","Q2"],
+    "ליווי קבוצתי":["אותו ליווי, לכמה לקוחות במקביל, ביותר רווח לשעה","להגדיר מסלול של 4 עד 6 מפגשים ולפתוח קבוצת פיילוט","Q2 עד Q3"],
+    "מנוי או קהילה בתשלום":["הכנסה חוזרת כל חודש וקשר קבוע עם הלקוחות","קבוצת בטא קטנה במחיר השקה","Q3"],
+    "מוצר דיגיטלי (מדריך, תבניות)":["מוצר קטן שנמכר לבד וגם מכניס לקוחות חדשות","מוצר אחד שפותר בעיה אחת, ודף מכירה פשוט","Q1 עד Q2"],
+    "אתר או דף נחיתה חדש":["מקום אחד שמסביר מה את עושה ומקבל פניות גם כשאת לא זמינה","לכתוב את התוכן: למי, מה, איך, המלצות, כפתור וואטסאפ","Q1"],
+    "ניוזלטר ורשימת תפוצה":["קהל שהוא שלך ולא תלוי באלגוריתם","מגנט לידים אחד ודף הרשמה","Q1"],
+    "שיתופי פעולה":["חשיפה לקהל חדש בלי תקציב פרסום","רשימה של 5 עסקים משלימים ופנייה לראשון","כל רבעון"],
+    "שימוש ב־AI בעבודה":["חיסכון בזמן על כתיבה, רעיונות, סיכומים ומענה","לבחור 2 תהליכים קבועים ולהכניס להם AI","Q1"]
+  };
+  let moves=(a.initiatives||[]).filter(m=>MOVES[m]).map(m=>({name:m,why:MOVES[m][0],first:MOVES[m][1],when:MOVES[m][2]}));
+  if(!moves.length){
+    const h0=(a.timeHog||[])[0];
+    moves=[{name:"מהלך אחד לבחירה",why:h0?`הכי הרבה שעות הולכות היום על "${h0}", שם השיפור ירגיש הכי מהר`:"עדיף מהלך אחד שמבוצע עד הסוף",first:"לבחור עד סוף Q1 מהלך אחד ולבדוק ביקוש",when:"החלטה ב־Q1"}];
+  }
+
+  /* ---- הדרכות ---- */
+  const TRAIN={
+    "שיווק ותוכן":"לייצר תוכן שמביא פניות ולא רק לייקים",
+    "מכירות ושיחות סגירה":"להפוך יותר פניות ללקוחות, בלי להרגיש שאת דוחפת",
+    "פרסום ממומן":"לבדוק קמפיין בתקציב קטן ולדעת לקרוא את התוצאות",
+    "AI ואוטומציות":"לחסוך שעות על המשימות שחוזרות על עצמן",
+    "תמחור וניהול כספים":"לתמחר לפי ערך ולדעת כמה העסק מרוויח באמת",
+    "ניהול זמן וארגון":"שבוע עבודה מתוכנן במקום כיבוי שריפות",
+    "מיתוג ואימג'":"להיראות בדיוק כמו המחיר שאת רוצה לקחת",
+    "צילום ועריכת וידאו":"להפיק תוכן איכותי לבד, מהנייד",
+    "ניהול צוות":"להעביר משימות ולסמוך על הצוות",
+    "כנס מקצועי בתחום":"להתעדכן, להכיר אנשים ולבנות שיתופי פעולה"
+  };
+  const noTrainBudget=(a.bTraining||"")==="אין תקציב כרגע";
+  const training=(a.trainings||[]).filter(t=>TRAIN[t]).map((t,i)=>({topic:t,why:TRAIN[t],when:"Q"+Math.min(4,1+i)}));
+  const trainingNote=noTrainBudget?"בלי תקציב הדרכות: וובינרים חינמיים, קהילות מקצועיות ותוכן מקצועי ביוטיוב. נושא אחד לרבעון.":"נושא אחד לרבעון, ומיישמים לפני שעוברים לבא.";
+
+  /* ---- תקציב 2027 ---- */
+  const rng=(cat,val)=>{const o=(BUDGET_OPTS[cat]||[]).find(x=>x[0]===val);return o?[o[1],o[2]]:[0,0]};
+  const parts3=[["marketing",a.bMarketing],["training",a.bTraining],["tools",a.bTools]];
+  let lo=0,hi=0,open=false;
+  parts3.forEach(([c,v])=>{const [l,u]=rng(c,v);lo+=l;if(u==null)open=true;else hi+=u;});
+  const nf=n=>n.toLocaleString("he-IL");
+  const bTotal = (hi===0&&!open) ? "עדיין אין תקציב מוגדר" : open ? `מעל ${nf(lo)} ₪` : `עד ${nf(hi)} ₪`;
+  const mainPlat=plats[0]||"אינסטגרם";
+  const mItems = noBudget
+    ? ["שיתופי פעולה וקהילות במקום פרסום","תוכן אורגני קבוע"]
+    : [a.ads==="ניסיתי בלי הצלחה"?"קמפיין בדיקה קטן על תוכן שכבר הצליח, לפני הגדלה":"קמפיינים ממומנים: מתחילים קטן ומגדילים את מה שעובד", "הפקת תוכן: צילום ועריכה", `קידום ב${mainPlat}`];
+  const toolMap={"תיאום פגישות והודעות ללקוחות":"מערכת תיאום פגישות","מענה לשאלות שחוזרות בוואטסאפ":"וואטסאפ עסקי ומענה אוטומטי","הצעות מחיר וחשבוניות":"מערכת חשבוניות","מעקב אחרי פניות ולקוחות":"CRM או מערכת לניהול לקוחות","גבייה ותשלומים":"סליקה וקישורי תשלום","יצירת תוכן ופרסום":"כלי עיצוב, עריכה ותזמון"};
+  const ini=a.initiatives||[];
+  let tItems=rt.map(t=>toolMap[t]).filter(Boolean);
+  if(ini.includes("קורס דיגיטלי")) tItems.push("פלטפורמת קורסים");
+  if(ini.includes("אתר או דף נחיתה חדש")) tItems.push("אתר, דומיין ואחסון");
+  if(ini.includes("ניוזלטר ורשימת תפוצה")) tItems.push("מערכת דיוור");
+  if(ini.includes("שימוש ב־AI בעבודה")||(a.trainings||[]).includes("AI ואוטומציות")) tItems.push("כלי AI");
+  tItems=[...new Set(tItems)].slice(0,5); if(!tItems.length) tItems=["רק מה שחוסך זמן בפועל. לבדוק כל מנוי פעם ברבעון"];
+  const trItems=training.length?training.slice(0,4).map(t=>t.topic):["נושא אחד שקשור למטרה המרכזית"];
+  const budgetPlan={
+    total:bTotal,
+    lines:[
+      {cat:"שיווק ופרסום",range:a.bMarketing||"",items:mItems},
+      {cat:"הדרכות וכנסים",range:a.bTraining||"",items:trItems},
+      {cat:"כלים ופלטפורמות",range:a.bTools||"",items:tItems}
+    ],
+    rule:"לחלק את התקציב לארבעה רבעונים ולשמור כ־15% בצד להגדלת מה שהוכיח את עצמו. בסוף כל רבעון בודקות מה החזיר את עצמו."
+  };
+  return {
+    title:`התוכנית של ${name} ל־2027`,
+    positioning:pos,
+    northStar:{goal:`${G} ב־2027`+(a.income?`, עם יעד של ${a.income} בחודש`:""), metrics:metricsBy.map(([k,d])=>({name:k,detail:d}))},
+    quarters:Q.map((q,i)=>({q:"Q"+(i+1),theme:q[0],focus:q[1],actions:q[2],milestone:q[3]})),
+    weekly, weeklyNote:`מבוסס על כ־${H} שעות בשבוע לשיווק`,
+    risks, first30, efficiency, moves, training, trainingNote, budget:budgetPlan,
+    closing: a.why ? `וזכרי למה את עושה את זה: ${a.why}` : "תוכנית טובה היא תוכנית שעובדים לפיה. צעד קטן כל שבוע מנצח תוכנית מושלמת שנשארת במגירה."
+  };
+}
+
+/* ================= PLAN RENDER ================= */
+function renderPlan(p, demo){
+  const name=esc((state.a.name||"").trim());
+  const maxMin=Math.max(...p.weekly.map(w=>w.minutes));
+  const fmt=m=> m>=60 ? (Math.round(m/60*10)/10)+" ש׳" : m+" ד׳";
+  let h = `<div class="plan-head"><div class="eyebrow">מפת הדרכים ל־2027</div><h1>${esc(p.title)}</h1><div class="pos"><b>משפט המיצוב שלך</b>${esc(p.positioning)}</div>${demo?'<span class="demo-flag">מצב הדגמה: תוכנית ממנוע מקומי</span>':""}</div>`;
+  h += `<div class="sec"><div class="k">מטרת־על</div><h2>לאן הולכים</h2><div class="goal">🎯 ${esc(p.northStar.goal)}</div><div class="metrics">${p.northStar.metrics.map(m=>`<div class="metric"><b>${esc(m.name)}</b><span>${esc(m.detail)}</span></div>`).join("")}</div></div>`;
+  h += `<div class="sec"><div class="k">מפת דרכים</div><h2>השנה, רבעון אחרי רבעון</h2><p class="intro">כל רבעון בונה על הקודם, כמו מדרגות.</p><div class="road anim">${p.quarters.map((q,i)=>`<div class="qcol"><div class="qbar" style="height:${70+i*42}px;animation-delay:${i*0.15}s"><b>${esc(q.q)}</b><span>${esc(q.theme)}</span></div></div>`).join("")}</div>`;
+  h += `<div class="qcards">${p.quarters.map(q=>`<article class="qcard"><header><h3>${esc(q.q)} · ${esc(q.theme)}</h3><span class="tag">${esc(q.focus)}</span></header><ul>${q.actions.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><div class="ms">🏁 אבן דרך: ${esc(q.milestone)}</div></article>`).join("")}</div></div>`;
+  if(p.efficiency){ const e=p.efficiency;
+    h += `<div class="sec"><div class="k">שיפור וייעול</div><h2>איפה העסק יכול לעבוד חכם יותר</h2><div class="goal">⏱️ ${esc(e.goal)}</div>`;
+    if(e.hogs&&e.hogs.length) h += `<div class="risks">${e.hogs.map(x=>`<div class="risk"><b>${esc(x.area)}</b><p>${esc(x.insight)}</p></div>`).join("")}</div>`;
+    if(e.improvements&&e.improvements.length) h += `<div class="qcards">${e.improvements.map(x=>`<article class="qcard"><header><h3>${esc(x.area)}</h3><span class="tag">לייעול</span></header><p class="mv">${esc(x.how)}</p><div class="ms">👣 צעד ראשון: ${esc(x.first)}</div></article>`).join("")}</div>`;
+    h += `<p class="intro">${esc(e.note||"")}</p></div>`; }
+  if(p.moves&&p.moves.length){
+    h += `<div class="sec"><div class="k">מהלכים חדשים</div><h2>מה בונים ב־2027</h2><div class="qcards">${p.moves.map(m=>`<article class="qcard"><header><h3>${esc(m.name)}</h3><span class="tag">${esc(m.when)}</span></header><p class="mv">${esc(m.why)}</p><div class="ms">👣 צעד ראשון: ${esc(m.first)}</div></article>`).join("")}</div></div>`; }
+  if((p.training&&p.training.length)||p.trainingNote){
+    h += `<div class="sec"><div class="k">הדרכות והתפתחות</div><h2>מה כדאי ללמוד השנה</h2>${(p.training||[]).length?`<div class="risks">${p.training.map(t=>`<div class="risk"><b>📚 ${esc(t.topic)} <span class="tag">${esc(t.when||"")}</span></b><p>${esc(t.why)}</p></div>`).join("")}</div>`:""}<p class="intro">${esc(p.trainingNote||"")}</p></div>`; }
+  if(p.budget){ const b=p.budget;
+    h += `<div class="sec"><div class="k">תקציב 2027</div><h2>נכנסים לשנה עם תקציב ידוע</h2><div class="goal">💰 תקציב שנתי כולל: ${esc(b.total)}</div><div class="qcards">${(b.lines||[]).map(l=>`<article class="qcard"><header><h3>${esc(l.cat)}</h3><span class="tag">${esc(l.range)}</span></header><ul>${(l.items||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></article>`).join("")}</div><p class="intro">${esc(b.rule||"")}</p></div>`; }
+  h += `<div class="sec"><div class="k">קצב שבועי</div><h2>איך נראה שבוע שיווק</h2><p class="intro">${esc(p.weeklyNote||"")}</p><div class="weekly anim">${p.weekly.map((w,i)=>`<div><div class="wrow"><span class="n">${esc(w.task)}</span><span class="b"><i style="width:${Math.round(w.minutes/maxMin*100)}%;animation-delay:${i*0.12}s"></i></span><span class="m">${fmt(w.minutes)}</span></div>${w.note?`<div class="wnote">${esc(w.note)}</div>`:""}</div>`).join("")}</div></div>`;
+  h += `<div class="sec"><div class="k">מה עלול לעצור אותך</div><h2>3 סיכונים ואיך עוקפים</h2><div class="risks">${p.risks.map(r=>`<div class="risk"><b>⚠️ ${esc(r.risk)}</b><p>${esc(r.fix)}</p></div>`).join("")}</div></div>`;
+  h += `<div class="sec"><div class="k">מתחילות עכשיו</div><h2>30 הימים הראשונים</h2><p class="intro">סמני כל משימה שסיימת. זה נשמר אצלך בדפדפן.</p><div class="weeks">${p.first30.map((w,wi)=>`<div class="week"><h3>${esc(w.week)}</h3>${w.tasks.map((t,ti)=>{const id=`t${wi}_${ti}`, on=state.done&&state.done[id];return `<label class="${on?"done":""}"><input type="checkbox" data-t="${id}" ${on?"checked":""}><span>${esc(t)}</span></label>`}).join("")}</div>`).join("")}</div></div>`;
+  h += `<div class="tools"><button class="btn2" id="pdfBtn" type="button">⬇️ שמירה כ־PDF</button><button class="btn2" id="shareBtn" type="button">💌 שלחי לחברה שצריכה את זה</button><button class="btn2" id="restartBtn" type="button">↻ למלא מחדש</button></div><p class="note" id="pdfNote" hidden></p>`;
+  const waText = encodeURIComponent(`היי מלי, מילאתי את מפת הדרכים ל־2027 ואשמח שנבנה את זה יחד 💜`);
+  h += `<div class="closing"><h2>רוצה שנבנה את זה יחד?</h2><p>${esc(p.closing)}</p><p>תוכנית על הנייר זה התחלה. בפגישת ייעוץ אישית נהפוך אותה לתוכנית עבודה שבועית, עם תוכן, קמפיינים ומדדים.</p><div class="row"><a class="btn2 solid" href="https://wa.me/${CONFIG.whatsapp}?text=${waText}" target="_blank" rel="noopener">לשיחה בוואטסאפ</a><a class="btn2" href="${CONFIG.linksPage}" target="_blank" rel="noopener">כל הדרכים לעבוד איתי</a></div><p class="note" style="color:#E9D6EC">וואטסאפ: <span dir="ltr">053-232-0777</span></p></div>`;
+  const v=$("#v-plan"); v.innerHTML=h; show("#v-plan");
+  v.querySelectorAll("input[data-t]").forEach(c=>c.addEventListener("change",()=>{state.done=state.done||{}; state.done[c.dataset.t]=c.checked; c.parentElement.classList.toggle("done",c.checked); save();}));
+  $("#pdfBtn").onclick=()=>{ track("pdf"); const inFrame = window.self!==window.top; if(inFrame){ const n=$("#pdfNote"); n.textContent="השמירה כ־PDF פועלת בגרסה החיה של הכלי."; n.hidden=false; } else window.print(); };
+  $("#shareBtn").onclick=async()=>{ track("share"); const url=location.href.split("#")[0]; const text="מצאתי כלי שבונה תוכנית פעולה אישית לעסק ל־2027. ממליצה!"; try{ if(navigator.share){ await navigator.share({title:"מפת הדרכים שלי ל־2027",text,url}); return; } }catch(e){} try{ await navigator.clipboard.writeText(text+" "+url); toast("הקישור הועתק 💜"); }catch(e){ toast("אפשר להעתיק את הקישור משורת הכתובת"); } };
+  $("#restartBtn").onclick=()=>{ const keep={name:state.a.name,phone:state.a.phone,email:state.a.email,consent:state.a.consent}; state={step:0,a:keep}; save(); show("#v-interview"); renderStep(); };
+}
+
+/* ================= PREVIEW BAR ================= */
+if(PREVIEW){
+  const bar=document.createElement("div");
+  bar.setAttribute("role","note");
+  bar.style.cssText="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;background:#2E0A33;color:#fff;border-radius:16px;padding:10px 14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:space-between;font-size:14px;font-weight:700;box-shadow:0 12px 30px rgba(46,10,51,.35)";
+  bar.innerHTML='<span>👀 מצב תצוגה: אפשר להתקדם בלי לענות. שום דבר לא נשמר.</span><span style="display:flex;gap:6px"><button type="button" id="pvStart" style="border:0;border-radius:10px;padding:7px 10px;font:inherit;cursor:pointer">להתחלה</button><button type="button" id="pvPlan" style="border:0;border-radius:10px;padding:7px 10px;font:inherit;cursor:pointer;background:#D82878;color:#fff">לתוכנית לדוגמה</button></span>';
+  document.body.appendChild(bar); document.body.style.paddingBottom="80px";
+  $("#pvStart").onclick=()=>{ state={step:0,a:{}}; save(); show("#v-welcome"); };
+  $("#pvPlan").onclick=()=>{ state.a={}; generate(); };
+}
+
+/* ================= BOOT ================= */
+load();
+if(state.plan){ renderPlan(state.plan, !CONFIG.workerUrl && !CONFIG.sheetUrl); }
+else if(Object.keys(state.a).length){ $("#resumeNote").hidden=false; $("#startBtn").firstChild.textContent="להמשיך מאיפה שעצרתי "; }
+</script>
+</body>
+</html>
