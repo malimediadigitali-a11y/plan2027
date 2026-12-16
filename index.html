@@ -330,7 +330,7 @@ const CONFIG = {
   sheetToken: "iW-e6Va8NjIjnimthZQnJRrSbXXxYmXt",
   whatsapp: "972532320777",
   linksPage: "https://lp.vp4.me/ppsm",
-  goatcounter: "" // אופציונלי: למשל "https://mali2027.goatcounter.com/count"
+  goatcounter: "https://mali-abitbul.goatcounter.com/count" // אופציונלי: למשל "https://mali2027.goatcounter.com/count"
 };
 
 /* מצב תצוגה: כתובת עם ?preview (או CONFIG.preview) מאפשרת לעבור בין כל השלבים בלי לענות, ולא שומרת ליד */
@@ -412,7 +412,7 @@ function load(){ try{ const s = JSON.parse(localStorage.getItem(LS_KEY)||"null")
 const EXCL = ["אף אחד מאלה","אין משימה מסוימת","לא בטוחה עדיין","אין כרגע"];
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function track(ev){ try{ if(CONFIG.goatcounter && navigator.sendBeacon){ navigator.sendBeacon(CONFIG.goatcounter+"?p=/event/"+ev+"&e=true"); } }catch(e){} }
+function track(ev){ try{ if(CONFIG.goatcounter && !PREVIEW && navigator.sendBeacon){ navigator.sendBeacon(CONFIG.goatcounter+"?p="+encodeURIComponent(ev)+"&t="+encodeURIComponent(ev)+"&e=true&rnd="+Math.random().toString(36).slice(2)); } }catch(e){} }
 function toast(msg){ const t=$("#toast"); t.textContent=msg; t.hidden=false; clearTimeout(toast._t); toast._t=setTimeout(()=>t.hidden=true,2600); }
 function show(id){ ["#v-welcome","#v-interview","#v-loading","#v-plan"].forEach(v=>$(v).hidden = v!==id); window.scrollTo({top:0,behavior:"smooth"}); }
 
@@ -499,6 +499,8 @@ function next(){
   else generate();
 }
 
+/* ספירת כניסה לדף */
+try{ if(CONFIG.goatcounter && !PREVIEW && navigator.sendBeacon) navigator.sendBeacon(CONFIG.goatcounter+"?p="+encodeURIComponent("/plan2027")+"&t="+encodeURIComponent(document.title)+"&r="+encodeURIComponent(document.referrer||"")+"&rnd="+Math.random().toString(36).slice(2)); }catch(e){}
 $("#startBtn").onclick=()=>{ track("start"); show("#v-interview"); renderStep(); };
 
 /* ================= GENERATION ================= */
